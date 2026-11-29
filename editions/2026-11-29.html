@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Sun Nov 29, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,700&family=Playfair+Display:wght@900&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@media screen { a:hover{text-decoration:underline}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:8px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px;color:#111}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+/* ---------- MASTHEAD (wsj.com header) ---------- */
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title { text-align: center; font-family: "Playfair Display", Georgia, serif; font-weight: 900; font-size: 30pt; letter-spacing: -0.3pt; line-height: 1.05; margin: 6pt 0 6pt; }
+.nav-sec { display: flex; flex-wrap: wrap; justify-content: center; gap: 2pt 10pt; border-top: 0.5pt solid #111; border-bottom: 2.5pt solid #111;
+  padding: 5pt 0 4pt; font-size: 7.1pt; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.nav-sec a { color: #111; }
+.rule2 { height: 0; }
+.databar { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 0.5pt solid #ccc; margin: 0 0 4pt; font-size: 8.4pt; line-height: 1.35; color: #333; }
+.databar > div { padding: 5pt 10pt 5pt 0; }
+.databar > div + div { border-left: 0.5pt solid #ccc; padding-left: 10pt; }
+.databar b { display: block; font-size: 7.4pt; letter-spacing: .08em; color: #111; }
+.databar .big { font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 17pt; color: #111; line-height: 1.1; margin-right: 4pt; }
+
+/* ---------- SECTION HEADERS ---------- */
+.sec-h { font-size: 9.5pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; border-top: 3pt solid #111;
+  padding-top: 4pt; margin: 12pt 0 6pt; break-after: avoid; page-break-after: avoid; }
+.sec-h span { font-weight: 500; color: #666; letter-spacing: .06em; }
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #0b5ea8; margin: 0 0 4pt; break-after: avoid; }
+
+/* ---------- ARTICLES ---------- */
+h1.lead { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 25pt; line-height: 1.08; letter-spacing: -0.2pt; margin: 0 0 7pt; break-after: avoid; }
+.deck { font-size: 12.5pt; line-height: 1.33; color: #444; margin: 0 0 8pt; break-after: avoid; }
+.byline { font-size: 8.5pt; color: #555; margin: 0 0 10pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #ddd; }
+.byline b { color: #111; }
+h2 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 19pt; line-height: 1.15; margin: 0 0 6pt; break-after: avoid; }
+h3 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 14.5pt; line-height: 1.2; margin: 0 0 6pt; break-after: avoid; }
+p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+.story { border-top: 0.5pt solid #ccc; padding-top: 9pt; margin-top: 9pt; }
+.pull { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 1.3; border-left: 3pt solid #111;
+  padding: 1pt 0 1pt 11pt; margin: 9pt 0 10pt; break-inside: avoid; }
+.pull .src { display: block; font-style: normal; margin-top: 3pt; }
+.src { font-size: 8pt; color: #666; letter-spacing: .01em; line-height: 1.35; }
+.tag { font-size: 6.8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 0.6pt solid #888; color: #444; padding: 0.5pt 3pt; border-radius: 2pt; white-space: nowrap; vertical-align: 1pt; }
+.tag.inv { background: #0b5ea8; border-color: #0b5ea8; color: #fff; }
+figure { margin: 0 0 10pt; break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 7.8pt; color: #666; margin-top: 3pt; }
+.story { display: flow-root; }
+.story figure { float: right; width: 2.6in; margin: 2pt 0 4pt 14pt; }
+.story figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ---------- KEY NUMBERS SIDEBAR ---------- */
+.numbers { border-top: 3pt solid #111; background: #f5f5f2; padding: 5pt 10pt 6pt; margin: 0 0 12pt; break-inside: avoid; }
+.ngrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+.numbers .kicker { color: #111; margin-bottom: 2pt; }
+table.d { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.3; }
+table.d tr { break-inside: avoid; }
+table.d td, table.d th { border-bottom: 0.4pt solid #d6d6d0; padding: 2.2pt 0; vertical-align: top; text-align: left; }
+table.d td.n { text-align: right; white-space: nowrap; font-weight: 700; padding-left: 6pt; }
+table.d tr.sec td { font-weight: 800; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: #0b5ea8; border-bottom: 0.6pt solid #111; padding-top: 6pt; }
+table.d th { font-size: 7.6pt; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1pt solid #111; }
+.numbers .src { font-size: 7.6pt; margin-top: 5pt; }
+
+/* ---------- INBOX / X LISTS ---------- */
+.brief { font-size: 10.5pt; padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+.brief:last-child { border-bottom: none; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+.brief .src { margin-left: 4pt; }
+ul.x .src { display: block; margin-top: 1pt; }
+#expert .brief { break-inside: auto; orphans: 2; widows: 2; }
+.private { border: 0.8pt dashed #888; background: #fafaf7; padding: 7pt 11pt 2pt; }
+.private .flag { break-after: avoid; font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.6pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a1c1c; margin-bottom: 7pt; }
+ul.x { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; font-size: 10.5pt; }
+ul.x li { padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+ul.x .handle { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+ul.x q { font-style: italic; }
+
+/* ---------- TRACKER / EVENTS / STUDY ---------- */
+.tracker td, .tracker th { font-size: 9.4pt; padding: 3pt 6pt 3pt 0; }
+.keep { }
+.tracker tr { break-inside: avoid; }
+.tracker h3, .keep h3 { break-after: avoid; }
+.tracker td:first-child { width: 1.25in; }
+.tracker td.n { width: 1.05in; }
+.verdict { background: #111; color: #fff; padding: 8pt 12pt; font-size: 10pt; line-height: 1.42; margin-top: 10pt; break-inside: avoid; }
+.verdict b { letter-spacing: .1em; text-transform: uppercase; font-size: 8.4pt; }
+table.ev { width: 100%; border-collapse: collapse; font-size: 9.8pt; line-height: 1.38; }
+table.ev td { border-bottom: 0.4pt solid #ddd; padding: 2pt 8pt 2pt 0; vertical-align: top; }
+table.ev tr { break-inside: avoid; }
+table.ev td.dt { font-weight: 700; white-space: nowrap; width: 1.3in; }
+table.ev td.st { font-size: 8pt; padding-top: 3.4pt; white-space: nowrap; text-align: right; color: #666; padding-right: 0; }
+.study { border: 1pt solid #111; border-top: 4pt solid #111; padding: 8pt 13pt 2pt; }
+.study { font-size: 10.5pt; }
+.study ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+.study li { margin-bottom: 3pt; break-inside: avoid; }
+.sub { margin-top: 10pt; border-top: 0.5pt solid #ccc; padding-top: 6pt; }
+.sub .kicker { color: #111; }
+ul.src { margin: 0; padding: 0; list-style: none; font-size: 7.9pt !important; columns: auto !important; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20pt; }
+ul.src li { margin-bottom: 2pt; break-inside: avoid; padding-left: 8pt; text-indent: -8pt; }
+ul.src li::before { content: "▸ "; color: #0b5ea8; }
+.foot { break-before: avoid; break-inside: avoid; margin-top: 10pt; border-top: 2pt solid #111; padding-top: 4pt; font-size: 7.2pt; color: #555; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4pt; }
+.foot span:not(:last-child)::after { content: "\00a0·"; }
+
+@media screen {
+  body { max-width: 800px; margin: 0 auto; padding: 16px 20px 40px; }
+}
+@media screen and (max-width: 640px) {
+  ul.src { grid-template-columns: 1fr; }
+  body { font-size: 16px; padding: 10px 14px 30px; }
+  .title { font-size: 30px; } h1.lead { font-size: 30px; } h2 { font-size: 23px; }
+  .ngrid, ul.x { grid-template-columns: 1fr; }
+  .story figure { float: none; width: auto; margin: 0 0 10px; } .story figure img { height: auto; }
+  .databar { grid-template-columns: 1fr; } .databar > div + div { border-left: none; padding-left: 0; border-top: 0.5pt solid #ccc; }
+  .topline, .foot { flex-direction: column; gap: 2px; }
+  table.ev td.st { display: none; }
+}
+</style>
+</head>
+<body class="wsj">
+
+<header>
+  <div class="topline"><span>Sunday, November 29, 2026</span><span>Vol. I · No. 54 · DRAM · NAND · HBM · Tel Aviv edition</span><span>Data ~08:45 IST · Weekend: no new closes</span></div>
+  <div class="title">The Memory Cycle Journal</div>
+  <nav class="nav-sec"><a href="#lead">Lead story</a><a href="#numbers">Key Numbers</a><a href="#inbox">From the Inbox</a><a href="#x">On X</a><a href="#tracker">Cycle Tracker</a><a href="#events">Events</a></nav>
+  <div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-11-29.pdf">Print PDF</a></div>
+  <div class="databar">
+    <div><b>KOREA — LAST CLOSE (FRI NOV 27, KRX)</b><span class="big">KOSPI 4,915.68</span>+4.34% · Samsung ₩179,100 · SK hynix ₩1,110,000 · Seoul reopens Monday 02:00 IST; MSCI rebalance at Monday’s close · Yonhap, Naver</div>
+    <div><b>US — LAST CLOSE (FRI NOV 27, HALF DAY)</b><span class="big">Micron $646.95</span>+7.60% · Sandisk $85.36 · SOX 9,186.71 (+4.69%) · No session since; reported in No. 53 · DRAM spot: no TrendForce session since Fri 18:10 GMT+8</div>
+  </div>
+</header>
+
+
+<section id="lead">
+  <div class="sec-h">Lead story</div>
+  <div class="kicker">Forecasts · Market size · 2028</div>
+  <h1 class="lead"><a href="https://www.dt.co.kr/article/12097797" target="_blank" rel="noopener">Forecasters Agree Memory Peaks in 2027 but Split on How Hard 2028 Lands</a></h1>
+  <p class="deck">Omdia puts 2026 memory sales near $970 billion, up 330%. A weekend tally of broker views shows the same pattern in each one: tight through 2027, then a shortage that almost closes in 2028. They disagree on how far prices fall after that.</p>
+  <div class="byline"><b>By the Memory Cycle Desk</b> · Tel Aviv · ~08:45 IST Sunday (UTC+2) · Markets shut; prices are Friday’s · <span class="tag">Confirmed</span> unless marked</div>
+
+  
+  <aside class="numbers" id="numbers">
+    <div class="kicker">Key Numbers · market size · forecasts</div>
+    <div class="ngrid">
+      <table class="d">
+        <tr class="sec"><td colspan="2">Omdia (via Yonhap, Nov 29)</td></tr>
+        <tr><td>2026 memory market</td><td class="n">~$970bn (+330%)</td></tr>
+        <tr><td>3Q26 DRAM / NAND</td><td class="n">$184.6bn / $114.6bn</td></tr>
+        <tr><td>4Q26 DRAM q/q</td><td class="n">+8% (~$200bn)</td></tr>
+        <tr><td>3Q DRAM share: Samsung / SKH</td><td class="n">38% / 29% (Counterpoint)</td></tr>
+      </table>
+      <table class="d">
+        <tr class="sec"><td colspan="2">Broker forecasts</td></tr>
+        <tr><td>GS DRAM shortfall 2027 / 2028</td><td class="n">5.1% / 1.2%</td></tr>
+        <tr><td>GS conv. DRAM ASP 2028</td><td class="n">−19% (SKH) / −20% (SEC)</td></tr>
+        <tr><td>GF 2027 DRAM q/q path</td><td class="n">+6 / +3 / 0 / 0%</td></tr>
+        <tr><td>JPM: cloud AI inventory</td><td class="n">2–3 wks (2018: 10–12)</td></tr>
+        <tr><td>SKH MSCI EM weight</td><td class="n">4.49% → 4.61%</td></tr>
+      </table>
+    </div>
+    <div class="src">What this shows: Omdia sizes from Yonhap (Digital Times, Aju). Goldman from Chosun Biz and 36Kr (Nov 22 report). GF path from WooFun and an X roundup; No. 52 printed it unsourced. JPM from Longbridge/EconoTimes. MSCI from Herald Economy. No markets traded since Friday.</div>
+  </aside>
+
+  <p>Market researcher Omdia estimates the 2026 memory market at about $970 billion, up 330% from about $230 billion in 2025. DRAM sales hit a record $184.6 billion in the third quarter (+345% y/y, +20% q/q) and should near $200 billion in the fourth (+8% q/q). NAND passed $100 billion in a quarter for the first time at $114.6 billion (+28% q/q) (Yonhap via Digital Times, Aju News). TrendForce’s figures put the year at a similar level: its 2027 forecasts imply about $1.0 trillion of DRAM plus NAND sales in 2026 (TECHi’s calculation). Counterpoint gives Samsung 38% and SK hynix 29% of third-quarter DRAM including HBM.</p>
+  <p>The broker views gathered over the weekend agree on 2027 and differ on 2028. Goldman’s Nov 22 report has the DRAM shortfall at 5.1% in 2027, one of the tightest years in 15 years, falling to 1.2% in 2028 as CXMT adds bits and PC and phone demand weakens. Goldman sees conventional DRAM prices down 19–20% in 2028 (Chosun Biz, 36Kr). GF Securities has cut its 2027 DRAM contract path to +6%, +3%, 0% and 0% q/q from +10/+7/+5/+3 (WooFun). That is the path No. 52 ran without a source. An X roundup adds that GF thinks prices could halve by 2028, that BNP Paribas sees DRAM and NAND prices falling by mid-2027, and that KB Securities expects Samsung and SK hynix DRAM prices up another 40% next year with only about 70% of demand met <span class="tag">Single source</span> (@pequityresearch). Goldman also sees memory at ~44% of hyperscaler capex in 2027 and ~40% in 2028, which on its capex forecast is flat memory spending of $480–520 billion in 2028 (@pequityresearch).</p>
+  <p><b>Our call:</b> late upcycle; tight through 2027 in servers and HBM; unchanged from No. 53. The weekend added no new prices. It did put sources behind the flatter 2027 path, and the 2028 range runs from flat spending to prices halving. <span class="tag inv">Cycle signal: 2027 agreed, 2028 disputed</span></p>
+
+  <article class="story">
+    <div class="kicker">Cycle signals · JPMorgan</div>
+    <h2><a href="https://longbridge.com/en/news/307086393" target="_blank" rel="noopener">JPMorgan Sees No Peak Signals, With One Warning Light on Memory Contracts</a></h2>
+    <p>JPMorgan’s Asia tech strategy team (Nov 27) says the market is pricing close to a “fundamental downcycle” while none of its four peak signals has turned. Cloud providers hold only 2–3 weeks of AI-related inventory, against 10–12 weeks before the 2018 memory downturn. Most new capacity does not arrive until early 2028, and 2026 wafer-equipment spending is only about 60% above the 2022 low. Lead times for wafers, packaging, substrates and memory are still getting longer. The exception is long-term pricing. JPM reads suppliers locking in higher prices as a bad sign, notes that such contracts failed in past wafer, analog and MCU cycles, and calls memory LTAs a “yellow light.” It also flags the risk of SE Asia GPU curbs plus a neocloud funding freeze leading to an inventory build (Longbridge, Tiger Brokers, EconoTimes).</p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Korea · Flows · Policy</div>
+    <h2><a href="https://en.yna.co.kr/view/AEN20261129000700320" target="_blank" rel="noopener">Seoul Readies Its Market Stabilization Fund as SK hynix Gains MSCI Weight</a></h2>
+    <p>Korea’s financial companies met on Sunday to check that they can pay in their pledges to the ₩10 trillion ($7.47 billion) stock stabilization fund. Authorities are weighing raising each group’s pledge to as much as ₩2 trillion, which could take the fund to about ₩20 trillion. The fund has only been used in 1990, 2003 and 2008. Last week KOSPI sidecars were triggered three times, on both the buy and sell side, and officials are cool on banning short sales (Yonhap). A meeting of financial-group chairs chaired by the FSC follows on Monday (Herald Economy). SK hynix’s MSCI EM weight rises to 4.61% from 4.49% at Monday’s close because its July ADR shares are now counted. Samsung Securities and Korea Investment estimate ₩585–860 billion of passive buying, about 10% of a day’s turnover. Monday is also the record date for the ₩20,000-a-share dividend (₩14.1 trillion) (Herald Economy). These are flows, not fundamentals. They could support the stock while Huang testifies on Dec 3.</p>
+  </article>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>· Since Sat ~08:45 IST · Read-only</span></div>
+  <div class="brief"><span class="tag inv">New</span> <b class="h">TSMC’s 2027 capex is the next test.</b> Jefferies’ checks point to TSMC 2027 capex of $85–90bn. That will be the benchmark for the 2028–29 AI view. Of more than 200 US and Canadian investors met, most are “very bearish” compared with three months ago, and some see a ~$1.5tn credit-market limit by 2028. Jefferies’ chip bottom-up implies at least $1.5tn of capex in 2027 and $2tn+ in 2028. No 2027 Nvidia order cuts seen. <span class="src">Jefferies Global Semis Daily, Taiwan (Shang, Sat Nov 28)</span></div>
+  <div class="brief"><span class="tag inv">New</span> <b class="h">Mid-cycle correction, not peak.</b> Cantor says its investor calls are “now 100% focused on the cycle and whether it is over.” It sees the June–November sell-off as mid-cycle, with semis at ~11x CY28 consensus, and expects any delays to be modest and to lengthen the cycle. Top picks include MU and SNDK in memory and WDC and STX in storage. <span class="src">Cantor, Weekly Muse-ings (Muse, Nov 28)</span></div>
+</section>
+
+
+
+
+<section id="x">
+  <div class="sec-h">On X <span>· Since Sat ~08:45 · IST</span></div>
+  <ul class="x">
+    <li><span class="handle">@pequityresearch</span> · Nov 29 02:00<br>Forecast roundup. GF: 2027 DRAM q/q +6/+3/0/0%, prices could halve by 2028. BNP: DRAM/NAND declines by mid-2027. KB: ASPs +40% in 2027, ~70% of demand met. Bernstein/Nomura: shortage to 4Q27. <span class="tag">Partly unverified</span><a class="src" href="https://x.com/pequityresearch/status/2126828488803942829">x.com/…/2126828488803942829</a></li>
+    <li><span class="handle">@pequityresearch</span> · Nov 29 01:00<br>JPMorgan rebuts the semis-peak call. Inventory, capacity and lead times show no peak; the sector could keep rising through 2028; memory LTAs are the caution flag.<a class="src" href="https://x.com/pequityresearch/status/2126813397849407854">x.com/…/2126813397849407854</a></li>
+    <li><span class="handle">@pequityresearch</span> · Nov 28 22:00<br>Goldman: memory ~44% of hyperscaler capex in 2027 and ~40% in 2028, about $484bn and $480–520bn. Separately, BofA says high-end memory supply covers only 60–70% of demand (Nov 28 18:00).<a class="src" href="https://x.com/pequityresearch/status/2126768090998554918">x.com/…/2126768090998554918</a></li>
+    <li><span class="handle">@jukan05</span> · Nov 29 05:54<br>Korean media: Samsung Foundry is a possible second source for Amazon’s Graviton 6 and Google’s Axion 3 (2nm) because TSMC is full. <span class="tag">Reported</span><a class="src" href="https://x.com/jukan05/status/2126887489541652689">x.com/…/2126887489541652689</a></li>
+  </ul>
+</section>
+
+
+<section id="tracker">
+  <div class="sec-h">Cycle Tracker <span>· 2027 agreed, 2028 disputed</span></div>
+  <div class="keep">
+  <table class="d tracker">
+    <tr><th>Gauge</th><th>Today vs Nov 28 (KPI watch list)</th><th style="text-align:right">Nudge</th></tr>
+    <tr><td><b>Contract ROC</b></td><td>GF’s flatter 2027 path now has a source (+6/+3/0/0). Goldman: 2028 conventional DRAM −19 to −20%. Month-end contracts due Nov 30</td><td class="n">Softer, known</td></tr>
+    <tr><td><b>Spot vs contract</b></td><td>No TrendForce session since Fri (DDR5 16Gb $60.333, −0.71%). Weekly spot due Dec 2</td><td class="n">No new data</td></tr>
+    <tr><td><b>Inventory / allocation</b></td><td>JPM: cloud AI inventory 2–3 weeks vs 10–12 in 2018. BofA: high-end supply 60–70% of demand. SK hynix sold out through 2029 (reported)</td><td class="n">Tight</td></tr>
+    <tr><td><b>Supply / capex</b></td><td>JPM: new capacity mostly from early 2028, WFE only ~60% above 2022 low. Goldman: 2028 supply +22% vs demand +17%</td><td class="n">2028 risk</td></tr>
+    <tr><td><b>Valuation / flows</b></td><td>Cantor: semis ~11x CY28. Investors “very bearish” (Jefferies). Korea stabilization fund; SK hynix MSCI buying Monday</td><td class="n">Support</td></tr>
+  </table>
+  </div>
+  <div class="verdict"><b>Verdict vs previous call (No. 53, Nov 28)</b><br>Late upcycle; tight through 2027 in servers and HBM; unchanged from No. 53. With no trading and no new spot data, the weekend’s news was about forecasts. GF’s flatter 2027 path now has a source, and Goldman sees 2028 conventional DRAM down about 20%. Against that, JPM finds no inventory or capacity peak signal before early 2028, and Goldman’s capex math keeps memory spending flat, not falling, in 2028. 2028 still leans softer. Next tests: month-end contracts, Korea’s November exports and Huang’s testimony.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>· Nov 30–Dec 17 · Israel time (IST, UTC+2) · US cash open 16:30</span></div>
+  <table class="ev">
+    <tr><td class="dt">Mon Nov 30</td><td>Month-end DRAM/NAND contract prices · MSCI rebalance at the Korea close; SK hynix dividend record date · Korea financial-group chairs meet on the stabilization fund · AWS re:Invent (to Dec 4)</td><td class="st">Contracts</td></tr>
+    <tr><td class="dt">Dec 1–4</td><td>Korea November exports 02:00, Nvidia GTC DC, Marvell FQ3 (1st) · Micron union proposal, TrendForce weekly spot (2nd) · Huang testifies 17:00, WSTS forecast (3rd) · Micron mediation 03:00, US payrolls (4th)</td><td class="st">Data</td></tr>
+    <tr><td class="dt">Dec 7–17</td><td>DRAM antitrust answers due (7th) · Fed 21:00, Broadcom FQ4, Micron buyback window opens (9th) · US CPI, TSMC sales (10th) · SEMICON Japan (mid-Dec) · Micron FQ1, call 23:30 (17th)</td><td class="st">Policy</td></tr>
+  </table>
+</section>
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://www.dt.co.kr/article/12097797" target="_blank" rel="noopener">Digital Times / Yonhap (Korean): Omdia sees 2026 memory market near $970bn (Nov 29)</a></li><li><a href="https://www.ajunews.com/view/20261129140338654" target="_blank" rel="noopener">Aju News (Korean): AI memory market &#x27;1,300 trillion won&#x27; era (Nov 29)</a></li><li><a href="https://www.techi.com/trendforce-dram-prices-fall-2028-bear-case-memory-stocks-micron-sandisk/" target="_blank" rel="noopener">TECHi: TrendForce sees DRAM prices falling from 2028 (Nov 28)</a></li><li><a href="https://biz.chosun.com/en/en-finance/2026/11/23/RXXK5VX6ZFAZNF5XXNVNGKYQUA/" target="_blank" rel="noopener">Chosun Biz: Goldman Sachs cuts Samsung and SK hynix targets on memory price outlook (Nov 23)</a></li><li><a href="https://eu.36kr.com/en/p/4083044608365448" target="_blank" rel="noopener">36Kr: Goldman Sachs forecast, 20% memory price drop expected in 2028 (Nov 24)</a></li><li><a href="https://woofun.ai/en/news/detail/124300" target="_blank" rel="noopener">WooFun: GF cuts 2027 DRAM outlook (Nov 29)</a></li><li><a href="https://longbridge.com/en/news/307086393" target="_blank" rel="noopener">Longbridge: JPMorgan refutes &#x27;semiconductor cycle peak&#x27; theory</a></li><li><a href="https://www.itiger.com/news/1196505104" target="_blank" rel="noopener">Tiger Brokers: JPMorgan, none of four key indicators flashing</a></li><li><a href="https://econotimes.com/JPMorgan-Finds-No-Broad-Peak-Signal-Across-Semiconductor-Cycle-1781345" target="_blank" rel="noopener">EconoTimes: JPMorgan finds no broad peak signal across semiconductor cycle</a></li><li><a href="https://en.yna.co.kr/view/AEN20261129000700320" target="_blank" rel="noopener">Yonhap: Financial firms to discuss expanding stock stabilization fund (Nov 29)</a></li><li><a href="https://biz.heraldcorp.com/article/10952091" target="_blank" rel="noopener">Herald Economy (Korean): SK hynix MSCI weight, dividend and stabilization fund (Nov 28)</a></li><li><a href="https://en.fnnews.com/news/202611291352312546" target="_blank" rel="noopener">Financial News: Five financial groups weigh raising stabilization-fund pledges (Nov 29)</a></li><li><a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4446583" target="_blank" rel="noopener">Yonhap Infomax (Korean): November exports poll (Nov 26)</a></li><li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce DRAM spot (last session Nov 27 18:10 GMT+8)</a></li><li><a href="https://www.trendforce.com/presscenter/news/20261127-13327.html" target="_blank" rel="noopener">TrendForce: DRAM contract price decline risk in 2028 (Nov 27)</a></li><li><a href="https://www.trendforce.com/presscenter/news/20261125-13321.html" target="_blank" rel="noopener">TrendForce: Chinese CSP cuts slow 2027 memory revenue growth (Nov 25)</a></li><li><a href="https://m.stock.naver.com/domestic/index/KOSPI/total" target="_blank" rel="noopener">Naver Finance: KOSPI</a></li><li><a href="https://stockanalysis.com/stocks/mu/history/" target="_blank" rel="noopener">StockAnalysis: Micron price history</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal · independent research digest · not investment advice</span><span>Unconfirmed reports are labeled as such. Figures are only those cited from named sources.</span><span>Edition #54 · Nov 29, 2026</span></div>
+</body>
+</html>
