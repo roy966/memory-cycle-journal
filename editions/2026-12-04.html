@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Fri Dec 4, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,700&family=Playfair+Display:wght@900&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@media screen { a:hover{text-decoration:underline}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:8px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px;color:#111}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+/* ---------- MASTHEAD (wsj.com header) ---------- */
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title { text-align: center; font-family: "Playfair Display", Georgia, serif; font-weight: 900; font-size: 30pt; letter-spacing: -0.3pt; line-height: 1.05; margin: 6pt 0 6pt; }
+.nav-sec { display: flex; flex-wrap: wrap; justify-content: center; gap: 2pt 10pt; border-top: 0.5pt solid #111; border-bottom: 2.5pt solid #111;
+  padding: 5pt 0 4pt; font-size: 7.1pt; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.nav-sec a { color: #111; }
+.rule2 { height: 0; }
+.databar { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 0.5pt solid #ccc; margin: 0 0 4pt; font-size: 8.4pt; line-height: 1.35; color: #333; }
+.databar > div { padding: 5pt 10pt 5pt 0; }
+.databar > div + div { border-left: 0.5pt solid #ccc; padding-left: 10pt; }
+.databar b { display: block; font-size: 7.4pt; letter-spacing: .08em; color: #111; }
+.databar .big { font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 17pt; color: #111; line-height: 1.1; margin-right: 4pt; }
+
+/* ---------- SECTION HEADERS ---------- */
+.sec-h { font-size: 9.5pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; border-top: 3pt solid #111;
+  padding-top: 4pt; margin: 12pt 0 6pt; break-after: avoid; page-break-after: avoid; }
+.sec-h span { font-weight: 500; color: #666; letter-spacing: .06em; }
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #0b5ea8; margin: 0 0 4pt; break-after: avoid; }
+
+/* ---------- ARTICLES ---------- */
+h1.lead { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 25pt; line-height: 1.08; letter-spacing: -0.2pt; margin: 0 0 7pt; break-after: avoid; }
+.deck { font-size: 12.5pt; line-height: 1.33; color: #444; margin: 0 0 8pt; break-after: avoid; }
+.byline { font-size: 8.5pt; color: #555; margin: 0 0 10pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #ddd; }
+.byline b { color: #111; }
+h2 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 19pt; line-height: 1.15; margin: 0 0 6pt; break-after: avoid; }
+h3 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 14.5pt; line-height: 1.2; margin: 0 0 6pt; break-after: avoid; }
+p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+.story { border-top: 0.5pt solid #ccc; padding-top: 9pt; margin-top: 9pt; }
+.pull { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 1.3; border-left: 3pt solid #111;
+  padding: 1pt 0 1pt 11pt; margin: 9pt 0 10pt; break-inside: avoid; }
+.pull .src { display: block; font-style: normal; margin-top: 3pt; }
+.src { font-size: 8pt; color: #666; letter-spacing: .01em; line-height: 1.35; }
+.tag { font-size: 6.8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 0.6pt solid #888; color: #444; padding: 0.5pt 3pt; border-radius: 2pt; white-space: nowrap; vertical-align: 1pt; }
+.tag.inv { background: #0b5ea8; border-color: #0b5ea8; color: #fff; }
+figure { margin: 0 0 10pt; break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 7.8pt; color: #666; margin-top: 3pt; }
+.story { display: flow-root; }
+.story figure { float: right; width: 2.6in; margin: 2pt 0 4pt 14pt; }
+.story figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ---------- KEY NUMBERS SIDEBAR ---------- */
+.numbers { border-top: 3pt solid #111; background: #f5f5f2; padding: 5pt 10pt 6pt; margin: 0 0 12pt; break-inside: avoid; }
+.ngrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+.numbers .kicker { color: #111; margin-bottom: 2pt; }
+table.d { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.3; }
+table.d tr { break-inside: avoid; }
+table.d td, table.d th { border-bottom: 0.4pt solid #d6d6d0; padding: 2.2pt 0; vertical-align: top; text-align: left; }
+table.d td.n { text-align: right; white-space: nowrap; font-weight: 700; padding-left: 6pt; }
+table.d tr.sec td { font-weight: 800; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: #0b5ea8; border-bottom: 0.6pt solid #111; padding-top: 6pt; }
+table.d th { font-size: 7.6pt; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1pt solid #111; }
+.numbers .src { font-size: 7.6pt; margin-top: 5pt; }
+
+/* ---------- INBOX / X LISTS ---------- */
+.brief { font-size: 10.5pt; padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+.brief:last-child { border-bottom: none; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+.brief .src { margin-left: 4pt; }
+ul.x .src { display: block; margin-top: 1pt; }
+#expert .brief { break-inside: auto; orphans: 2; widows: 2; }
+.private { border: 0.8pt dashed #888; background: #fafaf7; padding: 7pt 11pt 2pt; }
+.private .flag { break-after: avoid; font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.6pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a1c1c; margin-bottom: 7pt; }
+ul.x { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; font-size: 10.5pt; }
+ul.x li { padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+ul.x .handle { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+ul.x q { font-style: italic; }
+
+/* ---------- TRACKER / EVENTS / STUDY ---------- */
+.tracker td, .tracker th { font-size: 9.4pt; padding: 3pt 6pt 3pt 0; }
+.keep { }
+.tracker tr { break-inside: avoid; }
+.tracker h3, .keep h3 { break-after: avoid; }
+.tracker td:first-child { width: 1.25in; }
+.tracker td.n { width: 1.05in; }
+.verdict { background: #111; color: #fff; padding: 8pt 12pt; font-size: 10pt; line-height: 1.42; margin-top: 10pt; break-inside: avoid; }
+.verdict b { letter-spacing: .1em; text-transform: uppercase; font-size: 8.4pt; }
+table.ev { width: 100%; border-collapse: collapse; font-size: 9.8pt; line-height: 1.38; }
+table.ev td { border-bottom: 0.4pt solid #ddd; padding: 2pt 8pt 2pt 0; vertical-align: top; }
+table.ev tr { break-inside: avoid; }
+table.ev td.dt { font-weight: 700; white-space: nowrap; width: 1.3in; }
+table.ev td.st { font-size: 8pt; padding-top: 3.4pt; white-space: nowrap; text-align: right; color: #666; padding-right: 0; }
+.study { border: 1pt solid #111; border-top: 4pt solid #111; padding: 8pt 13pt 2pt; }
+.study { font-size: 10.5pt; }
+.study ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+.study li { margin-bottom: 3pt; break-inside: avoid; }
+.sub { margin-top: 10pt; border-top: 0.5pt solid #ccc; padding-top: 6pt; }
+.sub .kicker { color: #111; }
+ul.src { margin: 0; padding: 0; list-style: none; font-size: 7.9pt !important; columns: auto !important; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20pt; }
+ul.src li { margin-bottom: 2pt; break-inside: avoid; padding-left: 8pt; text-indent: -8pt; }
+ul.src li::before { content: "▸ "; color: #0b5ea8; }
+.foot { break-before: avoid; break-inside: avoid; margin-top: 10pt; border-top: 2pt solid #111; padding-top: 4pt; font-size: 7.2pt; color: #555; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4pt; }
+.foot span:not(:last-child)::after { content: "\00a0·"; }
+
+@media screen {
+  body { max-width: 800px; margin: 0 auto; padding: 16px 20px 40px; }
+}
+@media screen and (max-width: 640px) {
+  ul.src { grid-template-columns: 1fr; }
+  body { font-size: 16px; padding: 10px 14px 30px; }
+  .title { font-size: 30px; } h1.lead { font-size: 30px; } h2 { font-size: 23px; }
+  .ngrid, ul.x { grid-template-columns: 1fr; }
+  .story figure { float: none; width: auto; margin: 0 0 10px; } .story figure img { height: auto; }
+  .databar { grid-template-columns: 1fr; } .databar > div + div { border-left: none; padding-left: 0; border-top: 0.5pt solid #ccc; }
+  .topline, .foot { flex-direction: column; gap: 2px; }
+  table.ev td.st { display: none; }
+}
+</style>
+</head>
+<body class="wsj">
+
+<header>
+  <div class="topline"><span>Friday, December 4, 2026</span><span>Vol. I · No. 59 · DRAM · NAND · HBM · Tel Aviv edition</span><span>Data ~08:40 IST · Korea closed 08:30 IST</span></div>
+  <div class="title">The Memory Cycle Journal</div>
+  <nav class="nav-sec"><a href="#lead">Lead story</a><a href="#numbers">Key Numbers</a><a href="#inbox">From the Inbox</a><a href="#x">On X</a><a href="#tracker">Cycle Tracker</a><a href="#events">Events</a></nav>
+  <div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-12-04.pdf">Print PDF</a></div>
+  <div class="databar">
+    <div><b>KOREA — CLOSE (FRI DEC 4, KRX)</b><span class="big">KOSPI 5,241.55</span>−5.01% · Samsung ₩188,800 (−6.07%) · SK hynix ₩1,253,000 (−6.28%) · Naver, Daum</div>
+    <div><b>US — CLOSE (THU DEC 3)</b><span class="big">Micron $761.10</span>+5.78% · Sandisk $101.12 (+12.27%) · SOX 10,002.29 (+3.90%) · DRAM spot DDR5 16Gb $58.167 (−0.23%), Fri 11:00 GMT+8</div>
+  </div>
+</header>
+
+
+<section id="lead">
+  <div class="sec-h">Lead story</div>
+  <div class="kicker">Memory stocks · Goldman Sachs · OpenAI</div>
+  <h1 class="lead"><a href="https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html" target="_blank" rel="noopener">Memory Stocks Ride a Goldman Upgrade, Then Hit an OpenAI Air Pocket</a></h1>
+  <p class="deck">Goldman Sachs upgraded Micron and named Sandisk its top memory pick, sending the chip index back above 10,000. Hours later a report that OpenAI’s revenue has stalled ~20% below its own target turned Seoul from early gains to a 5.01% slide.</p>
+  <div class="byline"><b>By the Memory Cycle Desk</b> · Tel Aviv · ~08:40 IST Friday (UTC+2) · <span class="tag">Confirmed</span> unless marked</div>
+
+  
+  <aside class="numbers" id="numbers">
+    <div class="kicker">Key Numbers · Markets, demand and prices</div>
+    <div class="ngrid">
+      <table class="d">
+        <tr class="sec"><td colspan="2">Markets</td></tr>
+        <tr><td>Micron (Thu close)</td><td class="n">$761.10 (+5.78%)</td></tr>
+        <tr><td>Sandisk (Thu close)</td><td class="n">$101.12 (+12.27%)</td></tr>
+        <tr><td>SOX (Thu close)</td><td class="n">10,002.29 (+3.90%)</td></tr>
+        <tr><td>KOSPI (Fri close)</td><td class="n">5,241.55 (−5.01%)</td></tr>
+      </table>
+      <table class="d">
+        <tr class="sec"><td colspan="2">Demand and prices</td></tr>
+        <tr><td>OpenAI annualized revenue, Nov</td><td class="n">~$50bn (flat)</td></tr>
+        <tr><td>2027 phones / PCs (IDC)</td><td class="n">−12.6% / −11.2%</td></tr>
+        <tr><td>Memory prices, 4Q26 (IDC)</td><td class="n">+20–30%</td></tr>
+        <tr><td>DDR5 16Gb spot (Fri)</td><td class="n">$58.167 (−0.23%)</td></tr>
+      </table>
+    </div>
+    <div class="src">What this shows: US closes from Yahoo and Nasdaq (CBC Globe and Gate News for the same figures); KOSPI from Naver and Daum; OpenAI revenue as reported by the Wall Street Journal (via Reuters, Investing.com); device forecasts and the quarterly memory-price rise from IDC (Dec 2); spot from the TrendForce board (Dec 4 11:00 GMT+8).</div>
+  </aside>
+
+  <p>Goldman Sachs analyst James Schneider upgraded Micron to Buy from Neutral on Thursday, even as he cut his price target to $1,100 from $1,250. “We believe Micron can capitalize on tight supply/demand dynamics in [DRAM] which we expect to continue in [2027], but recognize that uncertainty surrounding [2028] demand remains a meaningful risk,” he wrote (CNBC). Goldman ranked Sandisk first in memory, citing limited NAND supply additions, AI-inference demand and capital spending of only 3.4% of revenue, and cut Seagate to Neutral. Its 2027 outlook sees AI data-center builds of ~35 GW in 2027 and 57 GW in 2028 (Investing.com, TIKR).</p>
+  <p>After the US close, the Wall Street Journal reported that OpenAI ended November with about $50 billion of annualized revenue, roughly where it stood two months earlier and nearly 20% below its internal outlook for the quarter. The paper blamed the lackluster debut of its GPT-6.2 model in part; Reuters said it could not immediately verify the report (Reuters via StreetInsider, Investing.com). Seoul turned on the news. The KOSPI opened at 5,619.51 and reached 5,682.55 before falling; the exchange triggered a sell-side sidecar at 2:43 p.m. It closed down 5.01% at 5,241.55. SK hynix ended −6.28% at ₩1,253,000 and Samsung −6.07% at ₩188,800 (Naver, Daum, Yonhap).</p>
+  <p><b>Our call:</b> late upcycle; tight through 2027 in servers and HBM; unchanged vs No. 58, but a touch looser at the demand edge. Supply stays tight (Goldman, IDC, Nomura); OpenAI’s stall is the first hard strain at the most leveraged AI buyer. <span class="tag inv">Cycle signal: supply tight, demand risk up</span></p>
+
+  <article class="story">
+    <div class="kicker">Nvidia · Washington · Export controls</div>
+    <h2><a href="https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing" target="_blank" rel="noopener">Huang Concedes Chips Were Smuggled as Nvidia’s Server Pipeline Stalls</a></h2>
+    <p>Asked by Banking Committee Chairman Tim Scott whether smuggling was taking place, Huang said: “Regretfully, I do believe that computers are being smuggled with our chips in it.” He said he still does not believe Megaspeed diverted chips, but that Nvidia is investigating its affiliates and will share what it finds with the government (hearing transcript via The Singju Post; NPR). Commerce Secretary Howard Lutnick testifies to the same committee on Dec 17 (CNBC, Reuters). The new rules are already slowing hardware. Nikkei reports that previously approved Nvidia orders must go back through the company’s trade-compliance review, which can take eight weeks or more. Server makers want 50–100% upfront (Nikkei via TrendForce).</p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Devices · HBM · Spot</div>
+    <h2><a href="https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/" target="_blank" rel="noopener">IDC Sees Phones and PCs Shrinking Again in 2027 as Amazon Lines Up HBM4</a></h2>
+    <p>IDC now expects smartphone shipments to fall 12.6% in 2027 to 953 million, and PCs to drop 11.2% to 227 million, after double-digit declines in 2026. Long-term deals and AI orders take about half of memory capacity, some to 2030–31, so an AI slowdown would barely free supply; relief comes no earlier than 2H28. Price increases are slowing, to 20–30% this quarter from triple digits (IDC). At the high end, Amazon is working with Samsung and SK hynix on HBM4 and HBM4E for Trainium4 (Korea Economic Daily, Digitimes). Nomura sees HBM prices up 70–100% in 2027 <span class="tag">Via X; single source</span>. Spot is still sliding, more slowly: DDR5 16Gb $58.167 (−0.23%), DDR4 8Gb $41.107 (−0.22%) (TrendForce).</p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Follow-ups · Taiwan · Texas · China NAND</div>
+    <h2><a href="https://www.chosun.com/english/industry-en/2026/12/04/BCITDOTK5JEZTOYCE7V2JGICYY/" target="_blank" rel="noopener">Micron’s Taiwan Mediation Ends Without a Published Outcome; YMTC Seen Passing SK hynix</a></h2>
+    <p>Micron and its Taoyuan union met for a third mediation at 9 a.m. Friday Taipei time; no outcome had been published by our deadline. The union had accused managers of pressing members to sign individually (Newtalk). In Texas, Taylor has still not published the outcome of its Dec 2 council vote on HDR task orders for Samsung’s “Fab 2” (city agenda via DocketCity), while a Samsung Austin executive said the company has land for 11 US fabs and has invested more than $100 billion in the US (Herald Business). An Omdia report seen by ChosunBiz says SK hynix’s NAND wafer input fell 14% to 450,000 a quarter and stays there through 2027, while YMTC’s nearly doubles to 666,000, putting it ahead in NAND output by the fourth quarter of 2027. Omdia sees industry NAND price growth slowing to 3.7% this quarter from 26.4%. US November payrolls are due at 15:30 IST, with economists looking for about 90,000 jobs (AP, CNBC).</p>
+  </article>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>· Since Thu ~08:40 IST · Read-only</span></div>
+  
+  <div class="brief"><b class="h">Nothing else memory-specific.</b> Software notes, newsletters on Huang’s hearing and OpenAI, a Seeking Alpha Micron opinion piece, promotions. <span class="src">Both inboxes, read-only</span></div>
+</section>
+
+
+
+
+<section id="x">
+  <div class="sec-h">On X <span>· Since Thu ~08:40 · IST</span></div>
+  <ul class="x">
+    <li><span class="handle">@RealNickMugalli</span> · Dec 4 05:22<br>Asian stocks give up early gains on the OpenAI revenue miss: “KOSPI −4%, SK hynix −7%” (intraday, not the close). <span class="tag">Intraday</span><a class="src" href="https://x.com/RealNickMugalli/status/2128691439601144027">x.com/…/2128691439601144027</a></li>
+    <li><span class="handle">@pequityresearch</span> · Dec 4 01:00<br>Nomura: HBM prices up 70–100% y/y in 2027; DRAM market +62% to $1,212bn. <span class="tag">Unverified</span><a class="src" href="https://x.com/pequityresearch/status/2128625329006907766">x.com/…/2128625329006907766</a></li>
+    <li><span class="handle">@jukan05</span> · Dec 4 00:45<br>Korean media citing Omdia: YMTC to pass SK hynix in NAND output in 4Q27 (matches the ChosunBiz report).<a class="src" href="https://x.com/jukan05/status/2128621693795205176">x.com/…/2128621693795205176</a></li>
+  </ul>
+</section>
+
+
+<section id="tracker">
+  <div class="sec-h">Cycle Tracker <span>· Supply tight, demand risk up</span></div>
+  <div class="keep">
+  <table class="d tracker">
+    <tr><th>Gauge</th><th>Today vs Dec 3 (KPI watch list)</th><th style="text-align:right">Nudge</th></tr>
+    <tr><td><b>Contract ROC</b></td><td>Memory prices +20–30% this quarter, down from triple digits (IDC); NAND price growth slows to 3.7% in 4Q from 26.4% (Omdia)</td><td class="n">Rising, slower</td></tr>
+    <tr><td><b>Spot vs contract</b></td><td>DDR5 16Gb $58.167 (−0.23%), DDR4 8Gb $41.107 (−0.22%): still sliding, but more slowly than Thursday</td><td class="n">Softer</td></tr>
+    <tr><td><b>Inventory / allocation</b></td><td>LTAs and AI orders take ~half of capacity, some to 2030–31 (IDC); Samsung meets 50–60% of DRAM demand (Citi via X)</td><td class="n">Tight</td></tr>
+    <tr><td><b>Supply / capex</b></td><td>YMTC NAND wafers to 666k/qtr by 4Q27 vs SK hynix 450k (Omdia); Samsung has land for 11 US fabs; Micron Taoyuan talks unresolved</td><td class="n">China NAND watch</td></tr>
+    <tr><td><b>Demand / valuation</b></td><td>OpenAI revenue flat at ~$50bn; IDC phones −12.6%, PCs −11.2% in 2027; AWS lines up HBM4/4E. MU +5.78%, SNDK +12.27% Thu; KOSPI −5.01%, SK hynix −6.28% Fri</td><td class="n">Demand risk up</td></tr>
+  </table>
+  </div>
+  <div class="verdict"><b>Verdict vs previous call (No. 58, Dec 3)</b><br>Late upcycle; tight through 2027 in servers and HBM; unchanged vs No. 58, a touch looser at the demand edge. Supply is still the binding constraint (Goldman upgrade, IDC relief only in 2H28, AWS HBM4/4E). OpenAI’s stall is the first hard data point against the AI-funding loop. Next tests: payrolls today, Broadcom and the Fed Dec 9, Micron Dec 17.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>· Dec 4–18 · Israel time (IST, UTC+2) · US cash open 16:30</span></div>
+  <table class="ev">
+    <tr><td class="dt">Fri Dec 4</td><td>US November payrolls 15:30 (consensus ~90,000) · Micron Taoyuan mediation outcome awaited</td><td class="st">Data</td></tr>
+    <tr><td class="dt">Dec 7–9</td><td>DRAM antitrust answers (7th) · Micron buybacks resume; Fed decision 21:00; Broadcom FQ4 after the close, call 00:00 Thu (9th) · SEMICON Japan, Tokyo (9–11th)</td><td class="st">Earnings</td></tr>
+    <tr><td class="dt">Dec 10–18</td><td>TSMC November sales; US CPI 15:30 (10th) · Micron FQ1, call 23:30; Lutnick at Senate Banking (17th) · US 48D credit deadline Dec 31</td><td class="st">Earnings</td></tr>
+  </table>
+</section>
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html" target="_blank" rel="noopener">CNBC: Goldman Sachs upgrades Micron to buy on DRAM outlook (Dec 3)</a></li><li><a href="https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-5064440" target="_blank" rel="noopener">Investing.com: Goldman shuffles chip ratings in its 2027 outlook (Dec 3)</a></li><li><a href="https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron" target="_blank" rel="noopener">TIKR: Sandisk jumps as Goldman favors it over Micron (Dec 3)</a></li><li><a href="https://cbcglobe.com/en/articles/2026/12/03/breaking-new-york-stock-market-closes-mixed-nvidia-falls-whi-1f5d8ede" target="_blank" rel="noopener">CBC Globe: New York close, Micron and Sandisk surge (Dec 3)</a></li><li><a href="https://www.streetinsider.com/Reuters/OpenAI+trails+internal+fourth-quarter+revenue+targets%2C+WSJ+reports/27436410.html" target="_blank" rel="noopener">Reuters via StreetInsider: OpenAI trails internal Q4 revenue targets, WSJ reports (Dec 3)</a></li><li><a href="https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995" target="_blank" rel="noopener">Investing.com: OpenAI falls short of Q4 revenue targets, per WSJ (Dec 3)</a></li><li><a href="https://en.yna.co.kr/view/AEN20261204004600320" target="_blank" rel="noopener">Yonhap: KRX activates sell-side sidecar for KOSPI (Dec 4)</a></li><li><a href="https://singjupost.com/nvidia-nvda-ceo-jensen-huang-senate-banking-committee-hearing-transcript/" target="_blank" rel="noopener">The Singju Post: Huang Senate Banking hearing transcript (Dec 3)</a></li><li><a href="https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing" target="_blank" rel="noopener">NPR: Nvidia CEO Jensen Huang testifies to Senate committee (Dec 3)</a></li><li><a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html" target="_blank" rel="noopener">CNBC: Lutnick to face Senate hearing Dec. 17 (Dec 2)</a></li><li><a href="https://www.trendforce.com/news/2026/12/03/news-nvidia-ai-server-suppliers-reportedly-seek-up-to-100-upfront-payment-as-export-reviews-stretch-beyond-eight-weeks/" target="_blank" rel="noopener">TrendForce: Nvidia AI server suppliers seek up to 100% upfront payment, per Nikkei (Dec 3)</a></li><li><a href="https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/" target="_blank" rel="noopener">IDC: smartphones and PCs forecast to drop by double digits in 2027 (Dec 2)</a></li><li><a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202612030015" target="_blank" rel="noopener">Korea Economic Daily: Amazon teams up with Samsung, SK hynix on HBM4/HBM4E (Dec 3)</a></li><li><a href="https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html" target="_blank" rel="noopener">Digitimes: AWS in talks with Samsung, SK hynix for next-gen HBM (Dec 4)</a></li><li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce DRAM spot (Dec 4 11:00 GMT+8)</a></li><li><a href="https://newtalk.tw/news/view/2026-12-03/1075264" target="_blank" rel="noopener">Newtalk (Chinese): Micron Taoyuan third mediation; union accuses managers of pressure (Dec 3)</a></li><li><a href="https://www.docketcity.com/tx/taylor/meeting/510910" target="_blank" rel="noopener">DocketCity: Taylor City Council agenda, Dec 2</a></li><li><a href="https://biz.heraldcorp.com/article/10959051" target="_blank" rel="noopener">Herald Business: Samsung says it has sites for 11 fabs in US (Dec 4)</a></li><li><a href="https://www.chosun.com/english/industry-en/2026/12/04/BCITDOTK5JEZTOYCE7V2JGICYY/" target="_blank" rel="noopener">ChosunBiz: SK hynix NAND trails industry; YMTC to pass it by 4Q27, per Omdia (Dec 4)</a></li><li><a href="https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html" target="_blank" rel="noopener">CNBC: November jobs report preview (Dec 3)</a></li><li><a href="https://www.broadcom.com/company/news/financial-releases/64841" target="_blank" rel="noopener">Broadcom: Q4 FY2026 results on Wednesday, December 9</a></li><li><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx" target="_blank" rel="noopener">Micron: fiscal Q1 results on December 17, 2026</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal · independent research digest · not investment advice</span><span>Unconfirmed reports are labeled as such. Figures are only those cited from named sources.</span><span>Edition #59 · Dec 4, 2026</span></div>
+</body>
+</html>
