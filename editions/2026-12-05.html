@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Sat Dec 5, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,700&family=Playfair+Display:wght@900&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@media screen { a:hover{text-decoration:underline}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:8px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px;color:#111}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+/* ---------- MASTHEAD (wsj.com header) ---------- */
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title { text-align: center; font-family: "Playfair Display", Georgia, serif; font-weight: 900; font-size: 30pt; letter-spacing: -0.3pt; line-height: 1.05; margin: 6pt 0 6pt; }
+.nav-sec { display: flex; flex-wrap: wrap; justify-content: center; gap: 2pt 10pt; border-top: 0.5pt solid #111; border-bottom: 2.5pt solid #111;
+  padding: 5pt 0 4pt; font-size: 7.1pt; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.nav-sec a { color: #111; }
+.rule2 { height: 0; }
+.databar { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 0.5pt solid #ccc; margin: 0 0 4pt; font-size: 8.4pt; line-height: 1.35; color: #333; }
+.databar > div { padding: 5pt 10pt 5pt 0; }
+.databar > div + div { border-left: 0.5pt solid #ccc; padding-left: 10pt; }
+.databar b { display: block; font-size: 7.4pt; letter-spacing: .08em; color: #111; }
+.databar .big { font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 17pt; color: #111; line-height: 1.1; margin-right: 4pt; }
+
+/* ---------- SECTION HEADERS ---------- */
+.sec-h { font-size: 9.5pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; border-top: 3pt solid #111;
+  padding-top: 4pt; margin: 12pt 0 6pt; break-after: avoid; page-break-after: avoid; }
+.sec-h span { font-weight: 500; color: #666; letter-spacing: .06em; }
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #0b5ea8; margin: 0 0 4pt; break-after: avoid; }
+
+/* ---------- ARTICLES ---------- */
+h1.lead { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 25pt; line-height: 1.08; letter-spacing: -0.2pt; margin: 0 0 7pt; break-after: avoid; }
+.deck { font-size: 12.5pt; line-height: 1.33; color: #444; margin: 0 0 8pt; break-after: avoid; }
+.byline { font-size: 8.5pt; color: #555; margin: 0 0 10pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #ddd; }
+.byline b { color: #111; }
+h2 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 19pt; line-height: 1.15; margin: 0 0 6pt; break-after: avoid; }
+h3 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 14.5pt; line-height: 1.2; margin: 0 0 6pt; break-after: avoid; }
+p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+.story { border-top: 0.5pt solid #ccc; padding-top: 9pt; margin-top: 9pt; }
+.pull { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 1.3; border-left: 3pt solid #111;
+  padding: 1pt 0 1pt 11pt; margin: 9pt 0 10pt; break-inside: avoid; }
+.pull .src { display: block; font-style: normal; margin-top: 3pt; }
+.src { font-size: 8pt; color: #666; letter-spacing: .01em; line-height: 1.35; }
+.tag { font-size: 6.8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 0.6pt solid #888; color: #444; padding: 0.5pt 3pt; border-radius: 2pt; white-space: nowrap; vertical-align: 1pt; }
+.tag.inv { background: #0b5ea8; border-color: #0b5ea8; color: #fff; }
+figure { margin: 0 0 10pt; break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 7.8pt; color: #666; margin-top: 3pt; }
+.story { display: flow-root; }
+.story figure { float: right; width: 2.6in; margin: 2pt 0 4pt 14pt; }
+.story figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ---------- KEY NUMBERS SIDEBAR ---------- */
+.numbers { border-top: 3pt solid #111; background: #f5f5f2; padding: 5pt 10pt 6pt; margin: 0 0 12pt; break-inside: avoid; }
+.ngrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+.numbers .kicker { color: #111; margin-bottom: 2pt; }
+table.d { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.3; }
+table.d tr { break-inside: avoid; }
+table.d td, table.d th { border-bottom: 0.4pt solid #d6d6d0; padding: 2.2pt 0; vertical-align: top; text-align: left; }
+table.d td.n { text-align: right; white-space: nowrap; font-weight: 700; padding-left: 6pt; }
+table.d tr.sec td { font-weight: 800; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: #0b5ea8; border-bottom: 0.6pt solid #111; padding-top: 6pt; }
+table.d th { font-size: 7.6pt; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1pt solid #111; }
+.numbers .src { font-size: 7.6pt; margin-top: 5pt; }
+
+/* ---------- INBOX / X LISTS ---------- */
+.brief { font-size: 10.5pt; padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+.brief:last-child { border-bottom: none; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+.brief .src { margin-left: 4pt; }
+ul.x .src { display: block; margin-top: 1pt; }
+#expert .brief { break-inside: auto; orphans: 2; widows: 2; }
+.private { border: 0.8pt dashed #888; background: #fafaf7; padding: 7pt 11pt 2pt; }
+.private .flag { break-after: avoid; font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.6pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a1c1c; margin-bottom: 7pt; }
+ul.x { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; font-size: 10.5pt; }
+ul.x li { padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+ul.x .handle { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+ul.x q { font-style: italic; }
+
+/* ---------- TRACKER / EVENTS / STUDY ---------- */
+.tracker td, .tracker th { font-size: 9.4pt; padding: 3pt 6pt 3pt 0; }
+.keep { }
+.tracker tr { break-inside: avoid; }
+.tracker h3, .keep h3 { break-after: avoid; }
+.tracker td:first-child { width: 1.25in; }
+.tracker td.n { width: 1.05in; }
+.verdict { background: #111; color: #fff; padding: 8pt 12pt; font-size: 10pt; line-height: 1.42; margin-top: 10pt; break-inside: avoid; }
+.verdict b { letter-spacing: .1em; text-transform: uppercase; font-size: 8.4pt; }
+table.ev { width: 100%; border-collapse: collapse; font-size: 9.8pt; line-height: 1.38; }
+table.ev td { border-bottom: 0.4pt solid #ddd; padding: 2pt 8pt 2pt 0; vertical-align: top; }
+table.ev tr { break-inside: avoid; }
+table.ev td.dt { font-weight: 700; white-space: nowrap; width: 1.3in; }
+table.ev td.st { font-size: 8pt; padding-top: 3.4pt; white-space: nowrap; text-align: right; color: #666; padding-right: 0; }
+.study { border: 1pt solid #111; border-top: 4pt solid #111; padding: 8pt 13pt 2pt; }
+.study { font-size: 10.5pt; }
+.study ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+.study li { margin-bottom: 3pt; break-inside: avoid; }
+.sub { margin-top: 10pt; border-top: 0.5pt solid #ccc; padding-top: 6pt; }
+.sub .kicker { color: #111; }
+ul.src { margin: 0; padding: 0; list-style: none; font-size: 7.9pt !important; columns: auto !important; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20pt; }
+ul.src li { margin-bottom: 2pt; break-inside: avoid; padding-left: 8pt; text-indent: -8pt; }
+ul.src li::before { content: "▸ "; color: #0b5ea8; }
+.foot { break-before: avoid; break-inside: avoid; margin-top: 10pt; border-top: 2pt solid #111; padding-top: 4pt; font-size: 7.2pt; color: #555; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4pt; }
+.foot span:not(:last-child)::after { content: "\00a0·"; }
+
+@media screen {
+  body { max-width: 800px; margin: 0 auto; padding: 16px 20px 40px; }
+}
+@media screen and (max-width: 640px) {
+  ul.src { grid-template-columns: 1fr; }
+  body { font-size: 16px; padding: 10px 14px 30px; }
+  .title { font-size: 30px; } h1.lead { font-size: 30px; } h2 { font-size: 23px; }
+  .ngrid, ul.x { grid-template-columns: 1fr; }
+  .story figure { float: none; width: auto; margin: 0 0 10px; } .story figure img { height: auto; }
+  .databar { grid-template-columns: 1fr; } .databar > div + div { border-left: none; padding-left: 0; border-top: 0.5pt solid #ccc; }
+  .topline, .foot { flex-direction: column; gap: 2px; }
+  table.ev td.st { display: none; }
+}
+</style>
+</head>
+<body class="wsj">
+
+<header>
+  <div class="topline"><span>Saturday, December 5, 2026</span><span>Vol. I · No. 60 · DRAM · NAND · HBM · Tel Aviv edition</span><span>Data ~08:40 IST · Korea closed Saturday (Friday close shown)</span></div>
+  <div class="title">The Memory Cycle Journal</div>
+  <nav class="nav-sec"><a href="#lead">Lead story</a><a href="#numbers">Key Numbers</a><a href="#inbox">From the Inbox</a><a href="#x">On X</a><a href="#tracker">Cycle Tracker</a><a href="#events">Events</a></nav>
+  <div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-12-05.pdf">Print PDF</a></div>
+  <div class="databar">
+    <div><b>KOREA — CLOSE (FRI DEC 4, KRX; SHUT SATURDAY)</b><span class="big">KOSPI 5,241.55</span>−5.01% · Samsung ₩188,800 (−6.07%) · SK hynix ₩1,253,000 (−6.28%) · Naver, Daum, Yonhap</div>
+    <div><b>US — CLOSE (FRI DEC 4)</b><span class="big">Micron $727.08</span>−4.47% · Sandisk $102.46 (+1.33%) · SOX 9,362.48 (−6.40%) · Marvell $151.91 (−5.91%) · Nvidia $138.81 (−7.81%) · Seagate $543.12 (−6.63%) · DDR5 16Gb spot $57.833 (−0.80%), Fri 18:10 GMT+8</div>
+  </div>
+</header>
+
+
+<section id="lead">
+  <div class="sec-h">Lead story</div>
+  <div class="kicker">NAND supply · SK hynix · Chip stocks</div>
+  <h1 class="lead"><a href="https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html" target="_blank" rel="noopener">SK hynix Drops a $45 Billion New York NAND Plan as Chip Stocks Sink</a></h1>
+  <p class="deck">SK hynix’s Solidigm unit walked away from an upstate New York flash-memory factory, blaming a slowing NAND market and stalled US licences for its China plant. The chip index fell 6.4% as Nvidia delayed its quarterly filing and the OpenAI revenue scare spread; Sandisk finished higher.</p>
+  <div class="byline"><b>By the Memory Cycle Desk</b> · Tel Aviv · ~08:40 IST Saturday (UTC+2) · <span class="tag">Confirmed</span> unless marked</div>
+
+  
+  <aside class="numbers" id="numbers">
+    <div class="kicker">Key Numbers · Markets, supply and prices</div>
+    <div class="ngrid">
+      <table class="d">
+        <tr class="sec"><td colspan="2">Markets (Fri close)</td></tr>
+        <tr><td>Micron</td><td class="n">$727.08 (−4.47%)</td></tr>
+        <tr><td>Sandisk</td><td class="n">$102.46 (+1.33%)</td></tr>
+        <tr><td>SOX</td><td class="n">9,362.48 (−6.40%)</td></tr>
+        <tr><td>Nvidia</td><td class="n">$138.81 (−7.81%)</td></tr>
+      </table>
+      <table class="d">
+        <tr class="sec"><td colspan="2">Supply, prices, macro</td></tr>
+        <tr><td>Solidigm New York NAND plan</td><td class="n">$45bn, dropped</td></tr>
+        <tr><td>Kioxia buyback (max)</td><td class="n">¥2.2T, 25% of shares</td></tr>
+        <tr><td>DDR5 16Gb spot (Fri final)</td><td class="n">$57.833 (−0.80%)</td></tr>
+        <tr><td>US November payrolls</td><td class="n">−6,000</td></tr>
+      </table>
+    </div>
+    <div class="src">What this shows: US closes from Yahoo and Nasdaq (Motley Fool for the same figures); Solidigm from Reuters via CNBC; Kioxia from its TSE filing (Nikkei Asia); spot from the TrendForce board (Dec 4 18:10 GMT+8); payrolls from the BLS report (CNBC).</div>
+  </aside>
+
+  <p>Solidigm, SK hynix’s US subsidiary, has dropped its plan to build a NAND flash factory in upstate New York, two people familiar with the matter told Reuters on Friday. A spokesperson for Governor Kathy Hochul confirmed the withdrawal: “While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company’s decision.” One source cited a slowing NAND market and stalled talks with Washington over US-made equipment for SK hynix’s Dalian, China plant, whose sales were meant to fund the US fab (Reuters via CNBC). The project had been put at $45 billion. SK hynix was not immediately available for comment.</p>
+  <p>The rest of the tape was about AI money. Nvidia fell 7.81% to $138.81 on a report that it would miss its 10-Q deadline. After the bell it confirmed the delay in an SEC filing, citing the board’s investigation of Jensen Huang, a review of possible export-control violations and material weaknesses in internal controls, and said it expects to file by Wednesday (CNBC, SEC). The SOX lost 6.40% to 9,362.48; Micron fell 4.47% to $727.08 and Seagate 6.63%. Sandisk slid nearly 5% early, then closed up 1.33% at $102.46; its CEO told a UBS conference this week that long-term deals cover about half of fiscal 2027 output (Motley Fool). US payrolls fell 6,000 in November against a forecast gain of 86,000, with unemployment at 4.0% (CNBC). Economists still expect the Fed to raise rates on Dec 9 (Reuters via Investing.com).</p>
+  <p><b>Our call:</b> late upcycle; tight through 2027 in servers and HBM; unchanged vs No. 59. NAND supply got a touch tighter (Solidigm, Kioxia returning cash), while the demand edge loosened again (AI-trade selloff, faster spot declines). <span class="tag inv">Cycle signal: supply tight, demand risk up</span></p>
+
+  <article class="story">
+    <div class="kicker">Kioxia · Capital return · US listing</div>
+    <h2><a href="https://asia.nikkei.com/business/markets/equities/japan-s-kioxia-unveils-share-buyback-of-up-to-13.6bn" target="_blank" rel="noopener">Kioxia Plans a ¥2.2 Trillion Buyback and a US Listing</a></h2>
+    <p>Kioxia’s board set up a facility to buy back up to 400 million shares, 25% of those outstanding, for up to ¥2.2 trillion (about $13.6 billion) on the Tokyo exchange between Dec 21 and Mar 31. It follows an ¥800 billion buyback in August. To fund it, Kioxia will book ¥2,214.9 billion of profit for April–November in a provisional December closing. Some or all of the repurchased shares may be used for a US offering of American depositary shares; Kioxia has confidentially filed a draft F-1 with the SEC (company filing; Nikkei Asia). The plan came after Friday’s Tokyo close, so the shares trade on it Monday. In New York, Sandisk dipped early partly on worries about a US-listed Kioxia as a rival, then rebounded (Motley Fool).</p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Follow-ups · Taiwan · Samsung · Spot</div>
+    <h2><a href="https://news.pts.org.tw/article/838589" target="_blank" rel="noopener">Micron’s Taiwan Talks Fail Again as Union Plans a Hunger Strike</a></h2>
+    <p>Micron and its Taoyuan union ended a third mediation on Friday without agreement. Pay is no longer the issue: they remain split on the cooling-off period and peace clause in Micron’s eight-year offer. A fourth session is set for Dec 18 (PTS, ETtoday). The union’s president and secretary plan an open-ended hunger strike outside Taoyuan city hall from Monday, Dec 7, until the city certifies a cross-company union. Micron asked the union to reply by Monday so it can confirm a first-quarter profit bonus, and says the Taoyuan site is running normally (ETtoday). Separately, Samsung is in advanced talks to buy Modexus Solutions, the data-center cooling maker formerly known as Modine, for about $15 billion in cash; no final decision has been made (Bloomberg via Bloomberg Law) <span class="tag">Reported; not final</span>. Taylor, Texas, has still not published the outcome of its Dec 2 vote on Samsung “Fab 2” inspection orders. Spot fell faster on Friday: DDR5 16Gb closed at $57.833 (−0.80%), DDR4 16Gb $73.50 (−0.51%) (TrendForce).</p>
+  </article>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>· Since Fri ~08:30 IST · Read-only</span></div>
+  
+  <div class="brief"><b class="h">Nothing else memory-specific.</b> Newsletters on payrolls, OpenAI and Nvidia’s filing, a Seeking Alpha “Micron or SK hynix?” opinion piece, event invitations, promotions. <span class="src">Both inboxes, read-only</span></div>
+</section>
+
+
+
+
+<section id="x">
+  <div class="sec-h">On X <span>· Since Fri ~08:30 · IST</span></div>
+  <ul class="x">
+    <li><span class="handle">@wallstengine</span> · Dec 4 14:58<br>SK hynix’s Solidigm unit has dropped plans for a $45 billion NAND factory in upstate New York (matches the Reuters report).<a class="src" href="https://x.com/wallstengine/status/2128836222043009131">x.com/…/2128836222043009131</a></li>
+    <li><span class="handle">@jukan05</span> · Dec 4 12:35<br>Micron’s third Taoyuan mediation ended without agreement; the union plans an open-ended hunger strike from Dec 7 (matches Taiwan media).<a class="src" href="https://x.com/jukan05/status/2128800442318799015">x.com/…/2128800442318799015</a></li>
+    <li><span class="handle">@pequityresearch</span> · Dec 5 05:03<br>BofA on memory: “We don’t expect downturn until 2030”; 2027 DRAM ASP +32% y/y, 2028 −9%. <span class="tag">Unverified</span><a class="src" href="https://x.com/pequityresearch/status/2129049022174310761">x.com/…/2129049022174310761</a></li>
+    <li><span class="handle">@wallstengine</span> · Dec 5 00:20<br>Nvidia’s week: Dec 9 deadline for the delayed 10-Q (Fed day), Dec 10 Huang before House Intelligence, Dec 17 Lutnick. <span class="tag">Dec 10 unconfirmed</span><a class="src" href="https://x.com/wallstengine/status/2128977852477673725">x.com/…/2128977852477673725</a></li>
+  </ul>
+</section>
+
+
+<section id="tracker">
+  <div class="sec-h">Cycle Tracker <span>· Supply tight, demand risk up</span></div>
+  <div class="keep">
+  <table class="d tracker">
+    <tr><th>Gauge</th><th>Today vs Dec 4 (KPI watch list)</th><th style="text-align:right">Nudge</th></tr>
+    <tr><td><b>Contract ROC</b></td><td>No new contract print; TrendForce still sees conventional DRAM +10–15% in 4Q</td><td class="n">Rising, slower</td></tr>
+    <tr><td><b>Spot vs contract</b></td><td>DDR5 16Gb $57.833 (−0.80%) vs −0.23% Thursday; DDR4 16Gb $73.50 (−0.51%). Weekly: DDR4 8Gb −2.66%, 512Gb TLC wafer −8.18% (TrendForce, Dec 2)</td><td class="n">Softer, faster</td></tr>
+    <tr><td><b>Inventory / allocation</b></td><td>Sandisk: long-term deals cover ~half of FY27 output and ~two-thirds of FY28 bits; Kioxia buys back stock instead of adding supply</td><td class="n">Tight</td></tr>
+    <tr><td><b>Supply / capex</b></td><td>Solidigm drops $45bn New York NAND plan (slowing NAND, stalled Dalian licences)</td><td class="n">NAND supply tighter</td></tr>
+    <tr><td><b>Demand / valuation</b></td><td>SOX −6.40%, Micron −4.47%, Nvidia −7.81% on filing delay; payrolls −6,000; Fed hike still expected Dec 9.</td><td class="n">Demand risk up</td></tr>
+  </table>
+  </div>
+  <div class="verdict"><b>Verdict vs previous call (No. 59, Dec 4)</b><br>Late upcycle; tight through 2027 in servers and HBM; unchanged vs No. 59. NAND supply is a touch tighter: Solidigm abandoned a $45bn fab and Kioxia chose a ¥2.2T buyback. The demand and price edge loosened again: spot fell faster and the AI trade sold off on Nvidia’s filing delay and OpenAI. Next tests: Broadcom and the Fed Dec 9, Micron Dec 17.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>· Dec 7–21 · Israel time (IST, UTC+2) · US cash open 16:30</span></div>
+  <table class="ev">
+    <tr><td class="dt">Mon Dec 7</td><td>DRAM antitrust answers due (N.D. Cal.) · Micron Taoyuan union hunger strike from 10:00 Taipei (04:00 IST); Micron’s deadline for the union’s reply</td><td class="st">Legal</td></tr>
+    <tr><td class="dt">Dec 9–11</td><td>Micron buybacks may resume; Nvidia’s extended 10-Q deadline; Fed decision 21:00 (25bp hike expected); Broadcom FQ4 after the close, call 00:00 Thu (9th) · SEMICON Japan, Tokyo (9–11th) · TSMC November sales; US CPI 15:30 (10th)</td><td class="st">Earnings</td></tr>
+    <tr><td class="dt">Dec 17–21</td><td>Micron FQ1, call 23:30; Lutnick at Senate Banking (17th) · Micron Taoyuan fourth mediation (18th) · Kioxia buyback window opens (21st)</td><td class="st">Earnings</td></tr>
+  </table>
+</section>
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html" target="_blank" rel="noopener">Reuters via CNBC: SK Hynix drops $45 billion NAND factory plan in upstate New York (Dec 4)</a></li><li><a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" target="_blank" rel="noopener">CNBC: Nvidia delays 10-Q report, investigates ex-sales chief (Dec 4)</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener">SEC: Nvidia Form 12b-25 (NT 10-Q) for fiscal Q3 2027 (Dec 4)</a></li><li><a href="https://www.fool.com/investing/2026/12/04/why-did-micron-stock-drop-on-friday/" target="_blank" rel="noopener">Motley Fool: Why did Micron stock drop on Friday? (Dec 4)</a></li><li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/" target="_blank" rel="noopener">Motley Fool: Sandisk rises despite target cut and competition headlines (Dec 4)</a></li><li><a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" target="_blank" rel="noopener">CNBC: November jobs report, payrolls drop 6,000 (Dec 4)</a></li><li><a href="https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579" target="_blank" rel="noopener">Reuters via Investing.com: Fed rate hike seen next week</a></li><li><a href="https://fs2.magicalir.net/tdnet/2026/285A/20261204592016.pdf" target="_blank" rel="noopener">Kioxia: Notice regarding a facility for the repurchase of common shares (Dec 4)</a></li><li><a href="https://asia.nikkei.com/business/markets/equities/japan-s-kioxia-unveils-share-buyback-of-up-to-13.6bn" target="_blank" rel="noopener">Nikkei Asia: Kioxia unveils share buyback of up to $13.6bn (Dec 4)</a></li><li><a href="https://news.pts.org.tw/article/838589" target="_blank" rel="noopener">PTS (Chinese): Micron labor dispute, third mediation (Dec 4)</a></li><li><a href="https://www.ettoday.net/news/20261204/3283649.htm" target="_blank" rel="noopener">ETtoday (Chinese): Micron talks fail a third time; hunger strike planned (Dec 4)</a></li><li><a href="https://news.bloomberglaw.com/mergers-and-acquisitions/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions" target="_blank" rel="noopener">Bloomberg via Bloomberg Law: Samsung said to near $15 billion deal for Modexus</a></li><li><a href="https://en.yna.co.kr/view/AEN20261204005352320" target="_blank" rel="noopener">Yonhap: Seoul shares tumble 5 pct (Dec 4)</a></li><li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce DRAM spot (Dec 4 18:10 GMT+8)</a></li><li><a href="https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/" target="_blank" rel="noopener">TrendForce: memory spot price update (Dec 2)</a></li><li><a href="https://www.trendforce.com/presscenter/news/20261201-13333.html" target="_blank" rel="noopener">TrendForce: 3Q26 DRAM revenue and 4Q contract outlook (Dec 1)</a></li><li><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx" target="_blank" rel="noopener">Micron: fiscal Q1 results on December 17, 2026</a></li><li><a href="https://www.broadcom.com/company/news/financial-releases/64841" target="_blank" rel="noopener">Broadcom: Q4 FY2026 results on Wednesday, December 9</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal · independent research digest · not investment advice</span><span>Unconfirmed reports are labeled as such. Figures are only those cited from named sources.</span><span>Edition #60 · Dec 5, 2026</span></div>
+</body>
+</html>
