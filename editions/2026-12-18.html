@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Fri Dec 18, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,700&family=Playfair+Display:wght@900&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@media screen { a:hover{text-decoration:underline}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:8px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px;color:#111}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+/* ---------- MASTHEAD (wsj.com header) ---------- */
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title { text-align: center; font-family: "Playfair Display", Georgia, serif; font-weight: 900; font-size: 30pt; letter-spacing: -0.3pt; line-height: 1.05; margin: 6pt 0 6pt; }
+.nav-sec { display: flex; flex-wrap: wrap; justify-content: center; gap: 2pt 10pt; border-top: 0.5pt solid #111; border-bottom: 2.5pt solid #111;
+  padding: 5pt 0 4pt; font-size: 7.1pt; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.nav-sec a { color: #111; }
+.rule2 { height: 0; }
+.databar { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 0.5pt solid #ccc; margin: 0 0 4pt; font-size: 8.4pt; line-height: 1.35; color: #333; }
+.databar > div { padding: 5pt 10pt 5pt 0; }
+.databar > div + div { border-left: 0.5pt solid #ccc; padding-left: 10pt; }
+.databar b { display: block; font-size: 7.4pt; letter-spacing: .08em; color: #111; }
+.databar .big { font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 17pt; color: #111; line-height: 1.1; margin-right: 4pt; }
+
+/* ---------- SECTION HEADERS ---------- */
+.sec-h { font-size: 9.5pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; border-top: 3pt solid #111;
+  padding-top: 4pt; margin: 12pt 0 6pt; break-after: avoid; page-break-after: avoid; }
+.sec-h span { font-weight: 500; color: #666; letter-spacing: .06em; }
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #0b5ea8; margin: 0 0 4pt; break-after: avoid; }
+
+/* ---------- ARTICLES ---------- */
+h1.lead { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 25pt; line-height: 1.08; letter-spacing: -0.2pt; margin: 0 0 7pt; break-after: avoid; }
+.deck { font-size: 12.5pt; line-height: 1.33; color: #444; margin: 0 0 8pt; break-after: avoid; }
+.byline { font-size: 8.5pt; color: #555; margin: 0 0 10pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #ddd; }
+.byline b { color: #111; }
+h2 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 19pt; line-height: 1.15; margin: 0 0 6pt; break-after: avoid; }
+h3 { font-family: "Newsreader", "Source Serif Pro", Georgia, serif; font-weight: 700; font-size: 14.5pt; line-height: 1.2; margin: 0 0 6pt; break-after: avoid; }
+p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+.story { border-top: 0.5pt solid #ccc; padding-top: 9pt; margin-top: 9pt; }
+.pull { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 14pt; line-height: 1.3; border-left: 3pt solid #111;
+  padding: 1pt 0 1pt 11pt; margin: 9pt 0 10pt; break-inside: avoid; }
+.pull .src { display: block; font-style: normal; margin-top: 3pt; }
+.src { font-size: 8pt; color: #666; letter-spacing: .01em; line-height: 1.35; }
+.tag { font-size: 6.8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 0.6pt solid #888; color: #444; padding: 0.5pt 3pt; border-radius: 2pt; white-space: nowrap; vertical-align: 1pt; }
+.tag.inv { background: #0b5ea8; border-color: #0b5ea8; color: #fff; }
+figure { margin: 0 0 10pt; break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 7.8pt; color: #666; margin-top: 3pt; }
+.story { display: flow-root; }
+.story figure { float: right; width: 2.6in; margin: 2pt 0 4pt 14pt; }
+.story figure img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ---------- KEY NUMBERS SIDEBAR ---------- */
+.numbers { border-top: 3pt solid #111; background: #f5f5f2; padding: 5pt 10pt 6pt; margin: 0 0 12pt; break-inside: avoid; }
+.ngrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; }
+.numbers .kicker { color: #111; margin-bottom: 2pt; }
+table.d { width: 100%; border-collapse: collapse; font-size: 9pt; line-height: 1.3; }
+table.d tr { break-inside: avoid; }
+table.d td, table.d th { border-bottom: 0.4pt solid #d6d6d0; padding: 2.2pt 0; vertical-align: top; text-align: left; }
+table.d td.n { text-align: right; white-space: nowrap; font-weight: 700; padding-left: 6pt; }
+table.d tr.sec td { font-weight: 800; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: #0b5ea8; border-bottom: 0.6pt solid #111; padding-top: 6pt; }
+table.d th { font-size: 7.6pt; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1pt solid #111; }
+.numbers .src { font-size: 7.6pt; margin-top: 5pt; }
+
+/* ---------- INBOX / X LISTS ---------- */
+.brief { font-size: 10.5pt; padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+.brief:last-child { border-bottom: none; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+.brief .src { margin-left: 4pt; }
+ul.x .src { display: block; margin-top: 1pt; }
+#expert .brief { break-inside: auto; orphans: 2; widows: 2; }
+.private { border: 0.8pt dashed #888; background: #fafaf7; padding: 7pt 11pt 2pt; }
+.private .flag { break-after: avoid; font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.6pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a1c1c; margin-bottom: 7pt; }
+ul.x { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 18pt; font-size: 10.5pt; }
+ul.x li { padding: 0 0 4pt; margin: 0 0 4pt; border-bottom: 0.5pt solid #e0e0e0; break-inside: avoid; }
+ul.x .handle { font-family: "Libre Franklin", Arial, sans-serif; font-weight: 700; font-size: 10pt; }
+ul.x q { font-style: italic; }
+
+/* ---------- TRACKER / EVENTS / STUDY ---------- */
+.tracker td, .tracker th { font-size: 9.4pt; padding: 3pt 6pt 3pt 0; }
+.keep { }
+.tracker tr { break-inside: avoid; }
+.tracker h3, .keep h3 { break-after: avoid; }
+.tracker td:first-child { width: 1.25in; }
+.tracker td.n { width: 1.05in; }
+.verdict { background: #111; color: #fff; padding: 8pt 12pt; font-size: 10pt; line-height: 1.42; margin-top: 10pt; break-inside: avoid; }
+.verdict b { letter-spacing: .1em; text-transform: uppercase; font-size: 8.4pt; }
+table.ev { width: 100%; border-collapse: collapse; font-size: 9.8pt; line-height: 1.38; }
+table.ev td { border-bottom: 0.4pt solid #ddd; padding: 2pt 8pt 2pt 0; vertical-align: top; }
+table.ev tr { break-inside: avoid; }
+table.ev td.dt { font-weight: 700; white-space: nowrap; width: 1.3in; }
+table.ev td.st { font-size: 8pt; padding-top: 3.4pt; white-space: nowrap; text-align: right; color: #666; padding-right: 0; }
+.study { border: 1pt solid #111; border-top: 4pt solid #111; padding: 8pt 13pt 2pt; }
+.study { font-size: 10.5pt; }
+.study ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+.study li { margin-bottom: 3pt; break-inside: avoid; }
+.sub { margin-top: 10pt; border-top: 0.5pt solid #ccc; padding-top: 6pt; }
+.sub .kicker { color: #111; }
+ul.src { margin: 0; padding: 0; list-style: none; font-size: 7.9pt !important; columns: auto !important; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20pt; }
+ul.src li { margin-bottom: 2pt; break-inside: avoid; padding-left: 8pt; text-indent: -8pt; }
+ul.src li::before { content: "▸ "; color: #0b5ea8; }
+.foot { break-before: avoid; break-inside: avoid; margin-top: 10pt; border-top: 2pt solid #111; padding-top: 4pt; font-size: 7.2pt; color: #555; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4pt; }
+.foot span:not(:last-child)::after { content: "\00a0·"; }
+
+@media screen {
+  body { max-width: 800px; margin: 0 auto; padding: 16px 20px 40px; }
+}
+@media screen and (max-width: 640px) {
+  ul.src { grid-template-columns: 1fr; }
+  body { font-size: 16px; padding: 10px 14px 30px; }
+  .title { font-size: 30px; } h1.lead { font-size: 30px; } h2 { font-size: 23px; }
+  .ngrid, ul.x { grid-template-columns: 1fr; }
+  .story figure { float: none; width: auto; margin: 0 0 10px; } .story figure img { height: auto; }
+  .databar { grid-template-columns: 1fr; } .databar > div + div { border-left: none; padding-left: 0; border-top: 0.5pt solid #ccc; }
+  .topline, .foot { flex-direction: column; gap: 2px; }
+  table.ev td.st { display: none; }
+}
+.chart { display:block; margin:2pt 0 0; }
+</style>
+<body class="wsj">
+<header>
+  <div class="topline"><span>Friday, December 18, 2026</span><span>Vol. I · No. 73 · DRAM · NAND · HBM · Tel Aviv edition</span><span>Data ~08:20 IST · US Thu close</span></div>
+  <div class="title">The Memory Cycle Journal</div>
+  <nav class="nav-sec"><a href="#lead">Lead story</a><a href="#numbers">Key Numbers</a><a href="#inbox">From the Inbox</a><a href="#x">On X</a><a href="#tracker">Cycle Tracker</a><a href="#events">Events</a></nav>
+  <div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-12-18.pdf">Print PDF</a></div>
+  <div class="databar">
+    <div><b>US — LAST CLOSE (THU DEC 17)</b><span class="big">Micron $859.81</span>+7.24% (AH −6.6% to ~$802.90) · Sandisk $96.55 (+4.93%, AH −5.4%) · WDC $380.03 (+9.27%) · Seagate $630.78 (+11.14%) · SOX 10,180.03 (+8.65%) · Nvidia $137.77 (+11.75%) · Nasdaq 24,420.18 (+4.14%) · S&amp;P 500 7,196.60 (+3.19%)</div>
+    <div><b>ASIA — FRIDAY INTRADAY · SPOT</b><span class="big">KOSPI 5,118.98</span>−0.67% at 14:57 KST · SK hynix ₩1,212,000 (−0.98%) · Samsung ₩176,400 (−1.45%) · DDR5 16Gb spot $51.67 (−0.64%) · DDR4 16Gb $67.00 (−0.74%) · DDR4 8Gb $39.00 (−0.92%) (11:00 GMT+8)</div>
+  </div>
+</header>
+
+
+<section id="lead">
+  <div class="sec-h">Lead story</div>
+  <div class="kicker">Micron · FQ1 FY27 earnings · HBM &amp; margins</div>
+  <h1 class="lead"><a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" target="_blank" rel="noopener">Micron Beats on Record $63.6 Billion Quarter and $200 Billion HBM Call, Yet Drops 6.6% After Hours</a></h1>
+  <p class="deck">Non-GAAP EPS hit $39.93 and free cash flow reached $36.5 billion, with 2027 HBM sold out. Shares still fell as February-quarter guidance trailed buyside bogeys, gross margin plateaued at ~87%, and management flagged near-term NAND and export-control headwinds.</p>
+  <div class="byline">Micron 8-K &amp; Q1 FY27 Earnings Deck · CNBC · Seoul Economic Daily · EODHD · Dec 17–18, 2026</div>
+
+  <div class="numbers" id="numbers">
+    <h3>Key Numbers</h3>
+    <div class="ngrid">
+      <table class="d">
+        <tr class="sec"><td colspan="2">Micron FQ1 FY27 &amp; FQ2 Guide</td></tr>
+        <tr><td>FQ1 Rev (+366% YoY) / NG EPS</td><td class="n">$63.61B / $39.93</td></tr>
+        <tr><td>FQ1 NG GM (GAAP 86.7%) / FCF</td><td class="n">87.0% / $36.5B</td></tr>
+        <tr><td>DRAM / NAND Rev (ASP QoQ)</td><td class="n">$46.5B (+10%) / $16.6B (+20s%)</td></tr>
+        <tr><td>Inventory DIO (−14d) / Net Cash</td><td class="n">115d / $114.4B</td></tr>
+        <tr><td>FQ2 Guide: Rev / GM / NG EPS</td><td class="n">$68.0B / ~87% / $43.50</td></tr>
+      </table>
+      <table class="d">
+        <tr class="sec"><td colspan="2">Markets (Dec 17–18) &amp; Spot</td></tr>
+        <tr><td>MU Thu close / After-hours</td><td class="n">$859.81 (+7.24%) / −6.6%</td></tr>
+        <tr><td>SNDK Thu close / After-hours</td><td class="n">$96.55 (+4.93%) / −5.4%</td></tr>
+        <tr><td>Camtek / Nova / Tower (Thu)</td><td class="n">+7.41% / +5.97% / +9.94%</td></tr>
+        <tr><td>SK hynix / Samsung (14:56 KST)</td><td class="n">₩1,212k (−0.98%) / ₩176.4k (−1.45%)</td></tr>
+        <tr><td>DDR5 16Gb / DDR4 16Gb spot</td><td class="n">$51.67 (−0.64%) / $67.00 (−0.74%)</td></tr>
+      </table>
+    </div>
+    <div class="src">Sources: Micron Form 8-K &amp; Q1 FY27 deck (Dec 17); CNBC (Dec 17); EODHD (Thu US close, Fri 14:56 KST); TrendForce (Dec 18, 11:00 GMT+8).</div>
+  </div>
+
+  <p>Micron Technology posted record FQ1 FY27 revenue of $63.61 billion (+366% YoY, +17.3% QoQ) against LSEG consensus of $62.12 billion and its $60.0–$63.0 billion guide. Non-GAAP EPS reached $39.93 (vs $38.34 expected) and non-GAAP gross margin hit 87.0% (+75 bps vs guide). DRAM brought in $46.5 billion (73%, ASP ~+10% QoQ) and NAND $16.6 billion (26%, ASP +low-20s% QoQ; data-center SSDs ~$13B). Adjusted free cash flow reached a record $36.5 billion (OCF $48.25B; $119.15B cash). Since Dec 9, Micron has bought back ~$19 billion of stock (25M shares at $765 avg) and added $36 billion to its authorization ($71B total, $52B left).</p>
+
+  <p>Multi-year DRAM and HBM supply remains tight: CY27 HBM is sold out with a "significantly higher" Jan 1 pricing reset, and Micron sees the industry HBM TAM tripling YoY in 2027 to ~$200 billion. HBM4 bit shipments will pass HBM3E in early 2027, HBM4E (32Gb 1γ EUV dies) is sampling, and rising trade ratios (3:1→4:1→&gt;5:1) will constrain DRAM supply through 2028. Over 80% of FY27 and ~50% of FY28 volume is contracted across 29 SCAs ($41B commitments, $172B RPO, zero China SCAs), DIO fell 14 days QoQ to 115, and ASML DUV/EUV supply is locked through 2030.</p>
+
+  <p>Shares still fell 6.6% after hours to ~$802.90 after jumping 7.24% in regular trade (SOX +8.65%). FQ2 guidance ($68.0B ±$1.5B rev, $43.50 ±$1.00 NG EPS) beat LSEG ($67.64B / $42.33) but missed ~$69–$70B buyside bars, while CFO Mark Murphy guided gross margin flat at ~87% through FY27. Management also cited export-control licensing, DC financing/regulatory friction and weak consumer PC/phones—a single-digit % TAM drag hitting near-term NAND hardest, with Q2 NAND bits guided down QoQ (SNDK −5.4% AH).</p>
+</section>
+
+
+<section id="stories">
+  <div class="sec-h">More Memory News</div>
+
+  <article class="story">
+    <div class="kicker">Capex &amp; advanced packaging · US buildout</div>
+    <h2><a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/" target="_blank" rel="noopener">Micron Commits $25 Billion to New York Packaging and $600 Million to Wolfspeed SiC</a></h2>
+    <p>Micron unveiled a $25 billion advanced packaging campus in Marcy, NY (2031; Wolfspeed cleanroom lease 2028) and a $600 million multi-year Wolfspeed collaboration ($200M equity stake) on 300mm SiC thermal solutions for AI packaging. Near-term supply stays cleanroom-capped: Micron trimmed 1H FY27 net capex $1B to ~$24B (~50% construction). <span class="src">Reuters · Wolfspeed IR (Dec 17)</span></p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">China · HBM bottleneck</div>
+    <h2><a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/" target="_blank" rel="noopener">Huawei Targets Over 2 Million AI Chips in 2027, but HBM Shortage Threatens Goal</a></h2>
+    <p>Huawei aims to more than double AI chip shipments to &gt;2 million in 2027, Reuters reported exclusively Friday, but domestic HBM constraints threaten the target. Huawei has asked some customers to source their own memory and warned some products may fall back to older HBM2/HBM2E—showing how tightly allied HBM controls cap China's AI stack. <span class="src">Reuters (Dec 18)</span></p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Korea · Market &amp; HBM roadmap</div>
+    <h2><a href="https://en.yna.co.kr/view/AEN20261218006400320" target="_blank" rel="noopener">Seoul Slips on Micron Outlook; SK hynix Unveils HBM STCO Platform at IEDM 2026</a></h2>
+    <p>KOSPI dipped 0.67% to 5,118.98 (14:57 KST), Samsung −1.45% (₩176,400) and SK hynix −0.98% (₩1,212,000) as foreign net selling stretched to an 11th straight session. Separately, SK hynix unveiled an STCO platform at IEDM 2026 linking device physics to 16-Hi HBM and LLM servers (AOS 3D DRAM for low latency; AOS 3D FeRAM for high capacity). <span class="src">Yonhap · EODHD · SK hynix (Dec 17–18)</span></p>
+  </article>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>Read-only scan · Thu–Fri Dec 17–18</span></div>
+  <div class="brief"><b class="h">Cantor (C.J. Muse) — Micron (OW / Top Pick, PT $1,500): "Forget the NAND Noise."</b> Calls the −6–7% AH drop seasonal NAND softness, not a cycle peak; cites sold-out 2027 HBM (3x TAM), single-digit % China rev with zero SCAs, $52B buyback left, and $140B+ CY27 FCF / $200 EPS. <span class="src">Dec 17</span></div>
+  <div class="brief"><b class="h">Jefferies Asia TMT (Steven Wong) — Micron −6% AH Takeaways.</b> Q2 guide trailed ~$69B / $45 buyside bogeys, but management sees DRAM tighter in 2027–28 than 2026 (low-20s% bit growth), disclosed its first custom HBM5 program, and expects ~87% margins to hold in 2H FY27. <span class="src">Dec 17</span></div>
+  <div class="brief"><b class="h">Onto Innovation Analyst Day (Cantor PT $330; Jefferies PT $350).</b> Backlog jumped $200M in 5 weeks to $1.5B (&gt;70% CY27 Dragonfly booked); 3–5 yr target model $4B rev / $30 EPS at high end, backing HBM packaging/inspection demand (Onto 15x CY27E EPS vs Camtek 18x). <span class="src">Dec 17</span></div>
+</section>
+
+
+
+
+<section id="x">
+  <div class="sec-h">On X <span>Last 24h · Times IST · Relayed figures unverified</span></div>
+  <ul class="x">
+    <li><span class="handle"><a href="https://x.com/pequityresearch/status/2133689393198309821">@pequityresearch</a></span> (00:22): MU call: <q>our HBM not only is sold out for '27. From every HBM customer, we are getting upside requests for HBM.</q></li>
+    <li><span class="handle"><a href="https://x.com/pequityresearch/status/2133690249196847409">@pequityresearch</a></span> (00:26): MU call: <q>we see supply constraint and we do not see when we look out in the future when supply catches up with demand.</q></li>
+    <li><span class="handle"><a href="https://x.com/RealNickMugalli/status/2133757354940285240">@RealNickMugalli</a></span> (04:52): Market sold the wrong number at −7% AH: 2027 HBM sold out, 80% contracted, $36.5B FCF, $19B buybacks done.</li>
+    <li><span class="handle"><a href="https://x.com/J2Wick/status/2133780096758796775">@J2Wick</a></span> (06:23): DRAM spot fell across 15 of 19 products (none up); DDR5 spot ~−15% since late Oct despite Micron shortage warnings.</li>
+    <li><span class="handle"><a href="https://x.com/J2Wick/status/2133787048490516804">@J2Wick</a></span> (06:50): Meritz note: memory suppliers are asking AI customers to identify specific physical data-center projects during LTA talks.</li>
+    <li><span class="handle"><a href="https://x.com/jukan05/status/2133799817096925496">@jukan05</a></span> (07:59): Relays Reuters exclusive: Huawei's 2M AI-chip 2027 goal threatened by HBM shortage and potential HBM2/HBM2E fallback.</li>
+  </ul>
+</section>
+
+
+<section id="tracker" class="tracker">
+  <div class="sec-h">Cycle Tracker <span>vs No. 72 (Dec 17: slightly tighter)</span></div>
+  <table class="d">
+    <tr><th>KPI Playbook Signal</th><th>Today's Evidence (Dec 18)</th><th class="n">Read</th></tr>
+    <tr><td>Contract price ROC</td><td>MU Q1 DRAM ASP ~+10% QoQ, NAND +low-20s%; Q2 pricing positive; Jan 1 HBM reset "significantly higher."</td><td class="n">Firm (DRAM)</td></tr>
+    <tr><td>Spot vs contract</td><td>DDR5 16Gb $51.67 (−0.64%, ~−15% off peak); DDR4 16Gb $67.00 (−0.74%); 15/19 DRAM spot down.</td><td class="n">Soft / diverging</td></tr>
+    <tr><td>Inventory &amp; lead times</td><td>MU DIO fell 14d QoQ to 115d (DRAM &lt;115d, ≤Q1 through FY28); 29 SCAs ($41B); &gt;80% FY27 contracted.</td><td class="n">Very tight</td></tr>
+    <tr><td>Capex vs D&amp;A</td><td>MU 1H net capex cut $1B to ~$24B (~50% construction); $25B NY packaging is 2031; ASML EUV locked to 2030.</td><td class="n">Disciplined</td></tr>
+    <tr><td>HBM share &amp; China</td><td>CY27 HBM TAM seen ~3x to ~$200B; trade ratio 3:1→4:1→&gt;5:1; Huawei HBM bottleneck/HBM2E fallback.</td><td class="n">Tighter</td></tr>
+    <tr><td>Guidance &amp; valuation</td><td>MU beat Q1 &amp; guided Q2 above Street ($68B / $43.50), yet −6.6% AH on flat ~87% GM &amp; Q2 NAND bit drop.</td><td class="n">High bar / NAND</td></tr>
+  </table>
+  <div class="verdict"><b>Verdict — Mixed / Unchanged vs No. 72 (DRAM/HBM tighter, NAND looser):</b> Late upcycle with server DRAM and HBM locked tight through 2027–28 (sold-out 2027 HBM, ~$200B TAM, 115d DIO, $41B SCAs, Huawei HBM bottleneck). Offsetting that are plateaued ~87% gross margins, near-term NAND bit softness (Q2 down QoQ; SNDK −5.4% AH), export-control/consumer friction, and a still-sliding DRAM spot tape.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>Next ~2 weeks</span></div>
+  <table class="ev">
+    <tr><td class="dt">Fri Dec 18</td><td>US cash open post-Micron print (watch $765 buyback avg) · Trump–Lee summit · BOJ · US quad witching</td><td class="st">Today</td></tr>
+    <tr><td class="dt">~Mon Dec 21</td><td>Korea Dec 1–20 semiconductor export prelims (Korea Customs Service)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">~Wed Dec 31</td><td>TrendForce December month-end DRAM &amp; NAND contract price update</td><td class="st">Expected</td></tr>
+    <tr><td class="dt">Sat Jan 2</td><td>US NDAA chip-curb provisions take effect</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Jan 6–9</td><td>CES 2027 (Las Vegas) — AI PC/server memory &amp; HBM4/HBM4E showcases</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Early Jan</td><td>Samsung Electronics Q4 2026 preliminary earnings</td><td class="st">Date TBA</td></tr>
+  </table>
+</section>
+
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf" target="_blank" rel="noopener">Micron Q1 FY27 Earnings Deck (Dec 17)</a></li><li><a href="https://www.stocktitan.net/sec-filings/MU/8-k-micron-technology-inc-reports-material-event-e3d63875dd18.html" target="_blank" rel="noopener">Micron Form 8-K Q1 FY27 (Dec 17)</a></li><li><a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" target="_blank" rel="noopener">CNBC: Micron beats on earnings, stock still drops (Dec 17)</a></li><li><a href="https://en.sedaily.com/business/2026/12/18/micron-sees-hbm-market-nearing-200-billion-next-year-triple" target="_blank" rel="noopener">Seoul Economic Daily: Micron sees HBM market nearing $200B (Dec 18)</a></li><li><a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/" target="_blank" rel="noopener">Reuters: Micron plans $25B New York packaging site (Dec 17)</a></li><li><a href="https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx" target="_blank" rel="noopener">Wolfspeed IR: Micron &amp; Wolfspeed $600M SiC collaboration (Dec 17)</a></li><li><a href="https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/" target="_blank" rel="noopener">Reuters: Huawei targets &gt;2M AI chips in 2027, HBM shortage threatens goal (Dec 18)</a></li><li><a href="https://en.yna.co.kr/view/AEN20261218006400320" target="_blank" rel="noopener">Yonhap: Seoul shares down late Fri. morning on Micron outlook (Dec 18)</a></li><li><a href="https://news.skhynix.com/en/hbm-stco-in-iedm-2026/" target="_blank" rel="noopener">SK hynix Newsroom: HBM STCO platform at IEDM 2026 (Dec 17)</a></li><li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce: DRAM spot prices (Dec 18)</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal</span><span>Vol. I · No. 73</span><span>Friday, December 18, 2026</span><span>DRAM · NAND · HBM</span><span>Data as of ~08:20 IST</span></div>
+</body>
+</html>
