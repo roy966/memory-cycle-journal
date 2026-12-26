@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Saturday, December 26, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Source+Serif+4:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@media screen { body{max-width:1180px;margin:0 auto;padding:14px 18px;font-size:15px;font-family:"Source Serif 4",Georgia,serif}
+ .mast{grid-template-columns:200px 1fr 200px}.title{font-size:52px}
+ .top{grid-template-columns:260px 1fr 300px}.bottom{grid-template-columns:1.4fr 1fr 280px}
+ h1.lead{font-size:38px}.deck{font-size:18px}h2{font-size:21px}h3{font-size:17px}
+ .src,.tag,table.d,table.ev,.ear,.dateline,.kicker,.byline{font-size:12px}ul.x a.src{font-size:11px}
+ a{border-bottom:1px solid #999}a:hover{background:#f3eedf}
+ figure{margin:0 0 8px}figure img{width:100%;height:auto;display:block;border:1px solid #ccc}
+ figcaption{font-family:"Libre Franklin",sans-serif;font-size:11px;color:#555;margin-top:2px}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:6px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px}.readmore{font-family:"Libre Franklin",sans-serif;font-size:11px;font-weight:700;white-space:nowrap}}
+@media screen and (max-width:900px){ .mast,.top,.bottom{grid-template-columns:1fr}.ear{display:none}
+ .title{font-size:34px;white-space:normal}.col{border-left:none;padding:0;margin-bottom:18px}
+ .cols3,.cols2{column-count:1}.dateline{flex-wrap:wrap;gap:4px}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title-wrap { text-align: center; padding: 7pt 0 5pt; }
+.masthead { font-family: "Playfair Display", Georgia, serif; font-size: 28pt; font-weight: 900; letter-spacing: .01em; line-height: 1; margin: 0; }
+.tagline { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.2pt; color: #555; letter-spacing: .12em; text-transform: uppercase; margin-top: 3pt; }
+.rule2 { border-top: 2pt solid #111; border-bottom: 0.6pt solid #111; height: 3.5pt; margin-bottom: 7pt; }
+.databar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4pt 10pt; font-size: 8pt; color: #222;
+  background: #f5f5f3; border: 0.5pt solid #ddd; padding: 4pt 8pt; margin-bottom: 10pt; }
+.databar b { font-weight: 700; }
+.databar .dn { color: #a61c1c; }
+.databar .up { color: #1a6b34; }
+
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #7a1c1c; margin: 0 0 3pt; }
+h1.lead { font-family: "Newsreader", Georgia, serif; font-size: 21pt; font-weight: 700; line-height: 1.12; margin: 0 0 5pt; letter-spacing: -.01em; }
+.deck { font-size: 11.2pt; color: #333; line-height: 1.32; margin: 0 0 6pt; font-style: italic; }
+.byline { font-size: 8pt; color: #555; margin: 0 0 8pt; border-bottom: 0.5pt solid #ddd; padding-bottom: 5pt; }
+
+.kn { background: #f8f7f4; border-top: 1.5pt solid #111; border-bottom: 0.6pt solid #bbb; padding: 7pt 9pt; margin: 0 0 10pt; break-inside: avoid; }
+.kn-h { font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #111; margin: 0 0 5pt; }
+.kn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3pt 14pt; font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.6pt; }
+.kn-row { display: flex; justify-content: space-between; gap: 6pt; border-bottom: 0.4pt dotted #ccc; padding: 1.5pt 0; }
+.kn-row .k { color: #444; }
+.kn-row .v { font-weight: 700; color: #111; text-align: right; }
+.kn .src { font-size: 7.2pt; color: #666; margin-top: 4pt; }
+
+section { margin-top: 10pt; }
+.sec-h { font-size: 9pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #111;
+  border-top: 1.6pt solid #111; border-bottom: 0.5pt solid #ccc; padding: 3pt 0 2.5pt; margin: 0 0 7pt;
+  display: flex; justify-content: space-between; align-items: baseline; break-after: avoid; }
+.sec-h span { font-size: 7.6pt; font-weight: 400; color: #666; letter-spacing: .02em; text-transform: none; }
+
+p { margin: 0 0 6.5pt; text-align: left; }
+article.story { margin-bottom: 8pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #e2e2e2; break-inside: avoid; }
+article.story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+h2 { font-family: "Newsreader", Georgia, serif; font-size: 13.5pt; font-weight: 700; line-height: 1.18; margin: 0 0 3.5pt; }
+
+.brief { margin: 0 0 5.5pt; font-size: 10.3pt; line-height: 1.32; break-inside: avoid; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-size: 9.3pt; color: #111; }
+.brief .src { font-size: 7.8pt; color: #666; }
+
+.private { background: #fbfaf7; border-left: 2.5pt solid #7a1c1c; padding: 6pt 9pt; }
+.scan-note { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8pt; color: #555; margin: 0 0 6pt; line-height: 1.32; }
+.bb { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin-top: 6pt; border-top: 0.5pt solid #ddd; padding-top: 6pt; break-inside: avoid; }
+.bb b { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.2pt; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 3pt; }
+.bb .bull b { color: #1a6b34; }
+.bb .bear b { color: #9c1f1f; }
+.bb ul { margin: 0; padding-left: 12pt; font-size: 9.4pt; line-height: 1.3; }
+.bb li { margin-bottom: 3pt; }
+
+ul.x { margin: 0; padding-left: 13pt; font-size: 10.2pt; line-height: 1.32; }
+ul.x li { margin-bottom: 4.5pt; break-inside: avoid; }
+ul.x .src { font-size: 7.8pt; color: #666; }
+
+table.d, table.ev { break-inside: avoid; width: 100%; border-collapse: collapse; font-size: 8.6pt; margin-bottom: 6pt; }
+table.d th, table.d td, table.ev td { padding: 3.5pt 5pt; border-bottom: 0.5pt solid #ddd; text-align: left; vertical-align: top; }
+table.d th { font-size: 7.6pt; text-transform: uppercase; letter-spacing: .05em; color: #555; border-bottom: 1pt solid #111; }
+table.d td.n, table.d th.n { text-align: right; white-space: nowrap; font-weight: 600; }
+table.ev td.dt { width: 19%; font-weight: 700; white-space: nowrap; }
+table.ev td.st { width: 16%; text-align: right; color: #555; white-space: nowrap; }
+
+.verdict { background: #f5f5f3; border-left: 2.5pt solid #111; padding: 6pt 9pt; font-size: 9.2pt; line-height: 1.35; break-inside: avoid; }
+.foot { margin-top: 4pt; padding-top: 3pt; border-top: 1pt solid #111; display: flex; justify-content: space-between; font-size: 7.6pt; color: #555; }
+</style>
+<body>
+
+
+<div class="topline">
+  <span>Vol. I · No. 80</span>
+  <span>Saturday, December 26, 2026</span>
+  <span>DRAM · NAND · HBM</span>
+</div>
+<div class="title-wrap">
+  <h1 class="masthead">The Memory Cycle Journal</h1>
+  <div class="tagline">Daily Intelligence on DRAM, NAND Flash &amp; High-Bandwidth Memory</div>
+</div>
+<div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-12-26.pdf">Print PDF</a></div>
+
+
+<div class="databar">
+  <span><b>DDR5 16Gb Spot (Dec 24):</b> $49.17 <span class="dn">−0.67%</span></span>
+  <span><b>DDR4 16Gb:</b> $64.88 <span class="dn">−0.95%</span></span>
+  <span><b>MU (Dec 24):</b> $760.19 <span class="dn">−1.41%</span></span>
+  <span><b>SNDK:</b> $87.46 <span class="up">+0.17%</span></span>
+  <span><b>SOX:</b> 9,743 <span class="dn">−0.90%</span></span>
+  <span><b>SEC (Dec 24):</b> ₩183,700 <span class="up">+1.60%</span></span>
+  <span><b>SKH:</b> ₩1,178,000 <span class="up">+0.08%</span></span>
+  <span><b>Kioxia (Dec 25):</b> ¥8,847 <span class="dn">−0.82%</span></span>
+</div>
+
+
+<div class="kicker">China Exposure · LTA Renegotiation · S.6088</div>
+<h1 class="lead"><a href="https://www.trendforce.com/news/2026/12/25/deep-dive-demand-and-policy-risks-mount-mapping-the-china-footprints-of-samsung-sk-hynix-and-micron/" target="_blank" rel="noopener">TrendForce Maps China Exposure as Beijing Vows "Resolute Countermeasures" Over Chip Bill</a></h1>
+<p class="deck">Samsung and SK hynix draw 22.9% and 23.7% of revenue from China and run large footprints there, while Micron sees only single-digit FY27 China revenue — just as Chinese tech giants push to renegotiate long-term contracts and Beijing warns Washington over S.6088.</p>
+<div class="byline">Compiled Dec 26, 2026 · Sources: TrendForce, CGTN, Al Jazeera, Congress.gov, Commercial Times</div>
+
+<div class="kn">
+  <div class="kn-h">Key Numbers · Dec 24–26, 2026</div>
+  <div class="kn-grid">
+    <div class="kn-row"><span class="k">China Revenue Share (9M26)</span><span class="v">SEC 22.9% · SKH 23.7%</span></div>
+    <div class="kn-row"><span class="k">China Output Share (2026)</span><span class="v">SEC ~40% · SKH 30–45%</span></div>
+    <div class="kn-row"><span class="k">Micron China Exposure</span><span class="v">Single-digit FY27 · 0/29 LTAs</span></div>
+    <div class="kn-row"><span class="k">CXMT DRAM Revenue Share (3Q26)</span><span class="v">9% (vs 5% YoY)</span></div>
+    <div class="kn-row"><span class="k">YMTC NAND Input (4Q27E)</span><span class="v">666k wpm (345k 1Q26)</span></div>
+    <div class="kn-row"><span class="k">Micron Backlog (FQ1 FY27)</span><span class="v">$172B (+28% QoQ)</span></div>
+    <div class="kn-row"><span class="k">DDR5 / DDR4 16Gb Spot (Dec 24)</span><span class="v">$49.17 / $64.88</span></div>
+    <div class="kn-row"><span class="k">Memory Cycle Score (Dec 25)</span><span class="v">48.28 · Turning / de-risk</span></div>
+  </div>
+  <div class="src">Sources: TrendForce (Dec 25), Counterpoint via The Star / Korea Herald (Dec 25), Omdia, Motley Fool (Dec 25), TrendForce spot (Dec 24). U.S., KRX &amp; TWSE closed Dec 25.</div>
+</div>
+
+<p>TrendForce's Dec 25 deep dive maps how exposed the big three memory makers are to China as cracks appear in Chinese demand. Citing The Information via Seeking Alpha, it reports that Chinese tech giants are seeking to renegotiate multiyear contracts with Samsung and SK hynix, pushing for lower volumes and prices as they reassess AI hardware demand — a sharp turn from October, when China's big internet firms were reported to be seeking server-DRAM deals running through 2035.</p>
+
+<p>The exposure is uneven. Samsung's China revenue jumped 260% YoY to ₩114.56 trillion in 9M26, lifting its share of sales from 13.3% to 22.9%, and its Xi'an complex makes roughly 40% of its NAND. SK hynix booked ₩56.14 trillion (23.7%) of 9M26 revenue in China, and TrendForce puts 30–35% of its DRAM and 40–45% of its NAND output in China. Micron, by contrast, expects China to be a single-digit share of FY27 revenue, and none of its 29 strategic customer agreements are with Chinese firms.</p>
+
+<p>Policy risk is rising on both sides. China's Commerce Ministry said Friday it will "assuredly take resolute countermeasures" if the U.S. AI chip bill becomes law, calling it a serious departure from what Trump and Xi agreed. S.6088 remains "Presented to President" on Congress.gov; Trump has said he will sign it ahead of the Jan 1 deadline. U.S. annual tool licenses for Korean China fabs expire Dec 31.</p>
+
+
+<section id="news">
+  <div class="sec-h">More Memory News <span>Dec 25–26</span></div>
+
+  <article class="story">
+    <div class="kicker">Shortage Duration · Spot vs Contract · China Supply</div>
+    <h2><a href="https://www.chinatimes.com/newspapers/20261226000188-260202" target="_blank" rel="noopener">ADATA Chairman Sees DRAM Shortage Lasting to 2030 as CXMT and YMTC Gain Share</a></h2>
+    <p>ADATA chairman Chen Libai said on Dec 25 that year-end book-closing has softened channel quotes, but upstream chipmaker prices remain firm and the memory market is still healthy (Commercial Times, Dec 26). Pointing to suppliers signing long-term contracts out to 2030, he expects the DRAM shortage to last until 2030, with low-earth-orbit satellite and robotics demand underestimated. He sees U.S. export controls disrupting the overall memory market for at most two months. The counterweight is China: Counterpoint says CXMT's share of global DRAM revenue rose to 9% in 3Q26 from 5% a year earlier, and Omdia estimates YMTC's NAND wafer input will nearly double from 345k in 1Q26 to 666k wafers a month in 4Q27, 48% above SK hynix plus Solidigm (The Star / Korea Herald, Dec 25).</p>
+  </article>
+
+  <article class="story">
+    <div class="kicker">Holiday Tape · Kioxia Holders · Micron Backlog</div>
+    <h2><a href="https://finance.biggo.com/news/bd77a65e-61c1-4821-b01f-7175cab005eb" target="_blank" rel="noopener">Kioxia Slips 0.82% in Tokyo's Holiday Session as Toshiba Stake Falls Below 10%</a></h2>
+    <p>Tokyo was the only major memory market open on Friday, Dec 25, and Kioxia (285A.T) closed at ¥8,847 (−0.82%) in thin trading. A Dec 25 filing showed Toshiba's Kioxia stake at 9.40% as of Dec 18, down from 10.46% and below 10% for the first time since the IPO; SK hynix is the top holder with an indirect stake of about 14.1%. In the U.S., Motley Fool (Dec 25) highlighted Micron's $172 billion of contracted sales, up 28% from $134 billion three months earlier, of which Micron expects to recognize only about $43 billion over the next 12 months. U.S., Korean and Taiwanese markets were closed Dec 25, so Dec 24 closes carry: MU −1.41%, SOX −0.90%, Samsung +1.60%, SK hynix +0.08%.</p>
+  </article>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>Dec 25 · Read-only scan</span></div>
+  <div class="brief"><b class="h">Memory Cycle Score (Dec 25):</b> 48.28, labeled "Turning / de-risk" (+0.07 on the day, +0.55 over 7 days, −5.34 over 30 days), and below the 50 line since Dec 10. Over the week, DRAM contract momentum fell 13.03 to 51.86, while prediction markets rose 59.50 to 84.85; no new alerts.</div>
+  <div class="brief"><b class="h">Pre-market semis digest (Dec 25, 15:00 IST):</b> TSMC is evaluating rare-earth-free motors for fab equipment as China weighs widening rare-earth curbs to chipmaking tools made abroad; Taiwan relies on China for 95.3% of its permanent magnets. Japan's METI secured a record ¥7.06 trillion (~$44B) in the FY2027 draft budget, including ¥2 trillion for AI, semiconductors and robotics.</div>
+  <div class="brief"><b class="h">Seeking Alpha — "Micron: Don't Believe The Pricing Projections" (Dec 25, teaser):</b> Bearish-leaning teaser: the stock more than tripled after the author's January 2026 Buy upgrade and recently returned above $750; only the opening lines were readable.</div>
+</section>
+
+
+
+
+<section id="onx">
+  <div class="sec-h">On X <span>Last 24 hours · Rumors flagged</span></div>
+  <div class="x-item"><b><a href="https://x.com/pequityresearch/status/2136688458676519389">@pequityresearch</a></b> (Dec 26) — ADATA chairman Chen Libai: DRAM shortage may persist to 2030, large CSP demand has not declined and DDR5 supply remains tight; export controls may disrupt memory for at most two months.</div>
+  <div class="x-item"><b><a href="https://x.com/pequityresearch/status/2136643158033207330">@pequityresearch</a></b> (Dec 26) — Counterpoint: global HBM demand in custom ASICs (bits) reaches 35× its 2024 level by 2028.</div>
+  <div class="x-item"><b><a href="https://x.com/pequityresearch/status/2136567671303160071">@pequityresearch</a></b> (Dec 26) — SemiAnalysis: Chinese DUV maker Yuliangsheng is expected to produce only 5 DUV machines this year versus a 12-machine target.</div>
+  <div class="x-item"><b><a href="https://x.com/pequityresearch/status/2136703563766378632">@pequityresearch</a></b> (Dec 26) — Posted Zhongji Innolight call Q&amp;A: most customers have placed 2027 orders, none cut, and industry shipments are capped by material shortages.</div>
+  <div class="x-item"><b><a href="https://x.com/wallstengine/status/2136483047168262308">@wallstengine</a></b> (Dec 25) — China's Commerce Ministry will "assuredly take resolute countermeasures" if the U.S. AI chip bill becomes law.</div>
+  <div class="x-item"><b><a href="https://x.com/dnystedt/status/2136392808793813447">@dnystedt</a></b> (Dec 25) — TSMC is evaluating rare-earth-free fab-equipment motors.</div>
+  <div class="x-item"><b><a href="https://x.com/OptionKing666/status/2136699844270199142">@OptionKing666</a></b> (Dec 26, unconfirmed) — Cites BofA (figure unconfirmed): SK hynix HBM sales $75.29B (2027E) → $97.59B (2028E).</div>
+  <div class="x-item"><b><a href="https://x.com/logicrxt/status/2136614237866979544">@logicrxt</a></b> (Dec 26) — Pushes back on Wedbush's memory "red flag": most names in the basket are module makers, not chipmakers, and Nanya grew in November.</div>
+  
+</section>
+
+
+<section id="tracker" class="tracker">
+  <div class="sec-h">Cycle Tracker <span>vs No. 79 (Dec 25: slightly looser)</span></div>
+  <table class="d">
+    <tr><th>KPI Playbook Signal</th><th>Today's Evidence (Dec 26)</th><th class="n">Read</th></tr>
+    <tr><td>Spot vs contract</td><td>No new spot session since Dec 24: DDR5 16Gb $49.17, DDR4 16Gb $64.88. ADATA: channel quotes soft on book-closing, chipmaker prices firm.</td><td class="n">Looser spot / Firm contract</td></tr>
+    <tr><td>AI server demand</td><td>No new AI-server forecast; ADATA says large CSP demand has not declined.</td><td class="n">Unchanged</td></tr>
+    <tr><td>HBM &amp; LTAs</td><td>Micron backlog $172B (+28% QoQ); ADATA sees shortage to 2030. But Chinese tech giants reportedly seek to renegotiate LTAs for lower volumes and prices.</td><td class="n">Tight / China risk</td></tr>
+    <tr><td>China supply</td><td>CXMT at 9% of 3Q26 DRAM revenue (from 5%); Omdia sees YMTC NAND input at 666k wpm by 4Q27, 48% above SK hynix + Solidigm.</td><td class="n">Looser (medium term)</td></tr>
+    <tr><td>Policy &amp; China</td><td>Beijing vows "resolute countermeasures" over S.6088 (still with the President); Dec 31 Korean China-fab license expiry and Jan 1 deadline ahead.</td><td class="n">Headwind</td></tr>
+    <tr><td>Equities</td><td>Holiday-thin tape: Kioxia −0.82% on Dec 25 as Toshiba fell below 10%; U.S., KRX and TWSE closed (Dec 24: MU −1.41%, SOX −0.90%).</td><td class="n">No new signal</td></tr>
+    <tr><td>Composite score</td><td>Memory Cycle Score 48.28 ("Turning / de-risk"), below 50 since Dec 10; DRAM contract momentum 51.86 (−13.03 WoW).</td><td class="n">Turning</td></tr>
+  </table>
+  <div class="verdict"><b>Verdict — Late upcycle; bifurcated — UNCHANGED vs No. 79:</b> Holiday-thin tape, no new spot or contract prints: we hold yesterday's slightly looser stance. China-side negatives — the LTA renegotiation push, Beijing's countermeasure warning, CXMT/YMTC gains — are offset by ADATA's shortage-to-2030 view and Micron's $172B backlog. Spot soft, HBM and contracts tight: late upcycle, bifurcated, unchanged.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>Next ~2 weeks</span></div>
+  <table class="ev">
+    <tr><td class="dt">Mon Dec 28</td><td>KRX major-shareholder tax-selling &amp; dividend-eligibility cutoff</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Wed Dec 30</td><td>KRX last trading day of 2026 (closed Dec 31); TrendForce weekly spot update</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Thu Dec 31</td><td>DRAMeXchange contract prices; Korean China-fab U.S. tool licenses expire</td><td class="st">Expected</td></tr>
+    <tr><td class="dt">Fri Jan 1</td><td>Presidential deadline on S.6088; Korea full-month December exports</td><td class="st">Policy watch</td></tr>
+    <tr><td class="dt">Tue Jan 5</td><td>U.S. JOLTS job openings (November)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Wed–Sat Jan 6–9</td><td>CES 2027 (Las Vegas)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">~Jan 7–8</td><td>Samsung Electronics Q4 2026 preliminary results (unconfirmed)</td><td class="st">Expected</td></tr>
+    <tr><td class="dt">Fri Jan 8</td><td>U.S. December jobs report (Employment Situation)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">~Sun Jan 10</td><td>Taiwan December memory sales; China rare-earth export-curb pause expires</td><td class="st">Policy watch</td></tr>
+  </table>
+</section>
+
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://www.trendforce.com/news/2026/12/25/deep-dive-demand-and-policy-risks-mount-mapping-the-china-footprints-of-samsung-sk-hynix-and-micron/" target="_blank" rel="noopener">TrendForce: Mapping the China footprints of Samsung, SK hynix, Micron (Dec 25)</a></li><li><a href="https://www.chinatimes.com/newspapers/20261226000188-260202" target="_blank" rel="noopener">Commercial Times: ADATA chairman — DRAM shortage to 2030 (Dec 26)</a></li><li><a href="https://www.thestar.com.my/business/business-news/2026/12/25/can-us-chip-curbs-shield-s-korean-firms-from-chinese-rivals" target="_blank" rel="noopener">The Star / Korea Herald: CXMT 9% DRAM share; YMTC 666k wpm by 4Q27 (Dec 25)</a></li><li><a href="https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/" target="_blank" rel="noopener">Motley Fool: Micron $172B contracted sales (Dec 25)</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal</span><span>Vol. I · No. 80</span><span>Saturday, December 26, 2026</span><span>DRAM · NAND · HBM</span><span>Data as of ~08:30 IST</span></div>
+</body>
+</html>
