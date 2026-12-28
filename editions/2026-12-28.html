@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Memory Cycle Journal — Monday, December 28, 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Source+Serif+4:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@media screen { body{max-width:1180px;margin:0 auto;padding:14px 18px;font-size:15px;font-family:"Source Serif 4",Georgia,serif}
+ .mast{grid-template-columns:200px 1fr 200px}.title{font-size:52px}
+ .top{grid-template-columns:260px 1fr 300px}.bottom{grid-template-columns:1.4fr 1fr 280px}
+ h1.lead{font-size:38px}.deck{font-size:18px}h2{font-size:21px}h3{font-size:17px}
+ .src,.tag,table.d,table.ev,.ear,.dateline,.kicker,.byline{font-size:12px}ul.x a.src{font-size:11px}
+ a{border-bottom:1px solid #999}a:hover{background:#f3eedf}
+ figure{margin:0 0 8px}figure img{width:100%;height:auto;display:block;border:1px solid #ccc}
+ figcaption{font-family:"Libre Franklin",sans-serif;font-size:11px;color:#555;margin-top:2px}
+ .nav{font-family:"Libre Franklin",sans-serif;font-size:12px;text-align:center;margin:6px 0;letter-spacing:.08em;text-transform:uppercase}
+ .nav a{margin:0 10px}.readmore{font-family:"Libre Franklin",sans-serif;font-size:11px;font-weight:700;white-space:nowrap}}
+@media screen and (max-width:900px){ .mast,.top,.bottom{grid-template-columns:1fr}.ear{display:none}
+ .title{font-size:34px;white-space:normal}.col{border-left:none;padding:0;margin-bottom:18px}
+ .cols3,.cols2{column-count:1}.dateline{flex-wrap:wrap;gap:4px}}
+</style>
+<style>
+@page { size: A4 portrait; margin: 0.45in 0.6in 0.55in;
+  @bottom-left { content: "The Memory Cycle Journal"; font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.5pt "Libre Franklin", Arial, sans-serif; color: #777; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif; color: #111; font-size: 11pt; line-height: 1.35;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: #0b5ea8; text-decoration: none; }
+h1 a, h2 a, h3 a { color: inherit; }
+h1 a:hover, h2 a:hover { text-decoration: underline; }
+.sans, .kicker, .byline, .src, .tag, .sec-h, .databar, table.d, table.ev, .verdict, .foot, figcaption, .nav-sec { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+
+.topline { display: flex; justify-content: space-between; font-size: 7.8pt; color: #555; letter-spacing: .02em;
+  font-family: "Libre Franklin", Arial, sans-serif; border-bottom: 0.5pt solid #ccc; padding-bottom: 3pt; }
+.title-wrap { text-align: center; padding: 7pt 0 5pt; }
+.masthead { font-family: "Playfair Display", Georgia, serif; font-size: 28pt; font-weight: 900; letter-spacing: .01em; line-height: 1; margin: 0; }
+.tagline { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.2pt; color: #555; letter-spacing: .12em; text-transform: uppercase; margin-top: 3pt; }
+.rule2 { border-top: 2pt solid #111; border-bottom: 0.6pt solid #111; height: 3.5pt; margin-bottom: 7pt; }
+.databar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4pt 10pt; font-size: 8pt; color: #222;
+  background: #f5f5f3; border: 0.5pt solid #ddd; padding: 4pt 8pt; margin-bottom: 10pt; }
+.databar b { font-weight: 700; }
+.databar .dn { color: #a61c1c; }
+.databar .up { color: #1a6b34; }
+
+.kicker { font-size: 8pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #7a1c1c; margin: 0 0 3pt; }
+h1.lead { font-family: "Newsreader", Georgia, serif; font-size: 21pt; font-weight: 700; line-height: 1.12; margin: 0 0 5pt; letter-spacing: -.01em; }
+.deck { font-size: 11.2pt; color: #333; line-height: 1.32; margin: 0 0 6pt; font-style: italic; }
+.byline { font-size: 8pt; color: #555; margin: 0 0 8pt; border-bottom: 0.5pt solid #ddd; padding-bottom: 5pt; }
+
+.kn { background: #f8f7f4; border-top: 1.5pt solid #111; border-bottom: 0.6pt solid #bbb; padding: 7pt 9pt; margin: 0 0 10pt; break-inside: avoid; }
+.kn-h { font-family: "Libre Franklin", Arial, sans-serif; font-size: 7.8pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #111; margin: 0 0 5pt; }
+.kn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3pt 14pt; font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.6pt; }
+.kn-row { display: flex; justify-content: space-between; gap: 6pt; border-bottom: 0.4pt dotted #ccc; padding: 1.5pt 0; }
+.kn-row .k { color: #444; }
+.kn-row .v { font-weight: 700; color: #111; text-align: right; }
+.kn .src { font-size: 7.2pt; color: #666; margin-top: 4pt; }
+
+section { margin-top: 10pt; }
+.sec-h { font-size: 9pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #111;
+  border-top: 1.6pt solid #111; border-bottom: 0.5pt solid #ccc; padding: 3pt 0 2.5pt; margin: 0 0 7pt;
+  display: flex; justify-content: space-between; align-items: baseline; break-after: avoid; }
+.sec-h span { font-size: 7.6pt; font-weight: 400; color: #666; letter-spacing: .02em; text-transform: none; }
+
+p { margin: 0 0 6.5pt; text-align: left; }
+article.story { margin-bottom: 8pt; padding-bottom: 7pt; border-bottom: 0.5pt solid #e2e2e2; break-inside: avoid; }
+article.story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+h2 { font-family: "Newsreader", Georgia, serif; font-size: 13.5pt; font-weight: 700; line-height: 1.18; margin: 0 0 3.5pt; }
+
+.brief { margin: 0 0 5.5pt; font-size: 10.3pt; line-height: 1.32; break-inside: avoid; }
+.brief b.h { font-family: "Libre Franklin", Arial, sans-serif; font-size: 9.3pt; color: #111; }
+.brief .src { font-size: 7.8pt; color: #666; }
+
+.private { background: #fbfaf7; border-left: 2.5pt solid #7a1c1c; padding: 6pt 9pt; }
+.scan-note { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8pt; color: #555; margin: 0 0 6pt; line-height: 1.32; }
+.bb { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin-top: 6pt; border-top: 0.5pt solid #ddd; padding-top: 6pt; break-inside: avoid; }
+.bb b { font-family: "Libre Franklin", Arial, sans-serif; font-size: 8.2pt; text-transform: uppercase; letter-spacing: .06em; display: block; margin-bottom: 3pt; }
+.bb .bull b { color: #1a6b34; }
+.bb .bear b { color: #9c1f1f; }
+.bb ul { margin: 0; padding-left: 12pt; font-size: 9.4pt; line-height: 1.3; }
+.bb li { margin-bottom: 3pt; }
+
+ul.x { margin: 0; padding-left: 13pt; font-size: 10.2pt; line-height: 1.32; }
+ul.x li { margin-bottom: 4.5pt; break-inside: avoid; }
+ul.x .src { font-size: 7.8pt; color: #666; }
+
+table.d, table.ev { break-inside: avoid; width: 100%; border-collapse: collapse; font-size: 8.6pt; margin-bottom: 6pt; }
+table.d th, table.d td, table.ev td { padding: 3.5pt 5pt; border-bottom: 0.5pt solid #ddd; text-align: left; vertical-align: top; }
+table.d th { font-size: 7.6pt; text-transform: uppercase; letter-spacing: .05em; color: #555; border-bottom: 1pt solid #111; }
+table.d td.n, table.d th.n { text-align: right; white-space: nowrap; font-weight: 600; }
+table.ev td.dt { width: 19%; font-weight: 700; white-space: nowrap; }
+table.ev td.st { width: 16%; text-align: right; color: #555; white-space: nowrap; }
+
+.verdict { background: #f5f5f3; border-left: 2.5pt solid #111; padding: 6pt 9pt; font-size: 9.2pt; line-height: 1.35; break-inside: avoid; }
+.foot { margin-top: 4pt; padding-top: 3pt; border-top: 1pt solid #111; display: flex; justify-content: space-between; font-size: 7.6pt; color: #555; }
+</style>
+<body>
+
+
+<div class="topline">
+  <span>Vol. I · No. 82</span>
+  <span>Monday, December 28, 2026</span>
+  <span>DRAM · NAND · HBM</span>
+</div>
+<div class="title-wrap">
+  <h1 class="masthead">The Memory Cycle Journal</h1>
+  <div class="tagline">Daily Intelligence on DRAM, NAND Flash &amp; High-Bandwidth Memory</div>
+</div>
+<div class="rule2"></div>
+<div class="nav"><a href="../index.html">Latest edition</a>·<a href="../archive.html">Archive</a>·<a href="../editions/2026-12-28.pdf">Print PDF</a></div>
+
+
+<div class="databar">
+  <span><b>DDR5 16Gb Spot (Dec 28):</b> $49.17 <span>0.00%</span></span>
+  <span><b>DDR4 16Gb:</b> $64.50 <span class="dn">−0.58%</span></span>
+  <span><b>KOSPI (11:20 KST):</b> 5,181.61 <span class="dn">−1.24%</span></span>
+  <span><b>SEC (intraday):</b> <span class="dn">−1.96%</span></span>
+  <span><b>SKH (intraday):</b> <span class="dn">−3.06%</span></span>
+  <span><b>MU (Dec 24):</b> $760.19 <span class="dn">−1.41%</span></span>
+  <span><b>SNDK (Dec 24):</b> $87.46 <span class="up">+0.17%</span></span>
+  <span><b>Kioxia (Dec 25):</b> ¥8,847 <span class="dn">−0.82%</span></span>
+</div>
+
+
+<div class="kicker">Policy · Export Controls · Korea Reopen</div>
+<h1 class="lead"><a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill" target="_blank" rel="noopener">Trump Won't Sign the Chip Export Bill but Lets It Become Law; Korean Memory Stocks Slide on the Reopen</a></h1>
+<p class="deck">The President reversed his Dec 24 pledge to sign the Export Controls Modernization Act, yet said he will not veto it — so S.6088 is still expected to become law around Jan 1. Samsung and SK hynix traded lower on Monday's Seoul reopen as the Dec 31 China-fab license expiry approaches.</p>
+<div class="byline">Compiled Dec 28, 2026 · Sources: CNN, PBS/AP, CBS, Seoul Economic Daily, Yonhap, Chosun Biz</div>
+
+<div class="kn">
+  <div class="kn-h">Key Numbers · Dec 27–28, 2026</div>
+  <div class="kn-grid">
+    <div class="kn-row"><span class="k">S.6088 Status</span><span class="v">Unsigned · becomes law ~Jan 1</span></div>
+    <div class="kn-row"><span class="k">SK hynix / Samsung (Mon intraday)</span><span class="v">−3.06% / −1.96% (11:20 KST)</span></div>
+    <div class="kn-row"><span class="k">DDR5 16Gb Spot (Dec 28)</span><span class="v">$49.17 · flat (first since slide)</span></div>
+    <div class="kn-row"><span class="k">DDR4 16Gb Spot (Dec 28)</span><span class="v">$64.50 · −0.58%</span></div>
+    <div class="kn-row"><span class="k">SK hynix M15X 2nd Cleanroom</span><span class="v">Move-in +2 months early · ≤90k wpm</span></div>
+    <div class="kn-row"><span class="k">Hana: SK hynix Q4 Shipments</span><span class="v">Below forecast · prices held</span></div>
+    <div class="kn-row"><span class="k">Policy Deadlines Ahead</span><span class="v">Dec 31 licenses · Jan 1 S.6088</span></div>
+    <div class="kn-row"><span class="k">Memory Cycle Score (Dec 25)</span><span class="v">48.28 · Turning / de-risk</span></div>
+  </div>
+  <div class="src">Sources: TrendForce DRAM spot page (Dec 28, 11:00 GMT+8), Yonhap (Dec 28, 11:20 KST), @J2Wick citing Economist Korea (Dec 28), Chosun Biz (Dec 28). U.S. figures are Dec 24 closes (last U.S. session).</div>
+</div>
+
+<p>President Trump said on Sunday, Dec 27, that he will not sign the Export Controls Modernization Act of 2026, reversing his Dec 24 statement that he would sign it. He added that he would "allow this misguided Legislation to move forward," which means the bill can become law without his signature. AP reported it "will become law on Jan. 1." As of Monday morning the bill remained enrolled and presented to the President, with no public-law number. The measure tightens congressional oversight of advanced AI-chip exports and presses allies to curb chipmaking-equipment exports to China.</p>
+
+<p>Seoul shares opened lower on Monday, the last day to buy for year-end dividends and the cutoff for major-shareholder tax selling. By 11:20 KST the KOSPI was down 1.24% at 5,181.61, with Samsung Electronics −1.96% and SK hynix −3.06% (Yonhap). Seoul Economic Daily tied the weakness to the export-bill news but quoted Mirae Asset's Seo Sang-young saying much of the concern was already priced in on Dec 22, when Samsung and SK hynix fell 3.61% and 5.21%. He called the scale of any Chinese retaliation "a major variable" for early next year. The KRX is closed Thursday Dec 31 and Friday Jan 1.</p>
+
+
+<section id="stories">
+  <div class="sec-h">More Memory News <span>Dec 27–28</span></div>
+
+  <figure><a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener"><img src="https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/24165321/HBM4_261224_thumb.jpg" alt="SK hynix HBM4E chip" loading="lazy" referrerpolicy="no-referrer"></a><figcaption>SK hynix&#x27;s HBM4E, which entered early mass production on Dec 27, 2026. Photo: SK hynix Newsroom</figcaption></figure><h2><a href="https://en.sedaily.com/business/2026/12/28/samsung-sk-hynix-clash-over-who-mass-produced-hbm4e-first" target="_blank" rel="noopener">HBM4E "First" Dispute: Samsung Says Qualification Supply Is Not Commercial Mass Production as It Clears 12-High Tests</a></h2>
+  <p>A day after SK hynix said it had begun mass production of 8-High 32GB HBM4E, Samsung Electronics pushed back on the "world's first" claim, arguing that supply for customers' quality-qualification tests is different from commercial mass production (Seoul Economic Daily, Dec 28). SK hynix says it is volume-producing parts with the same specifications and processes it will deliver, so it counts as mass production whether or not final certification is granted. Samsung notes Nvidia's Rubin Ultra, which will carry HBM4E, launches in the second half of next year. TrendForce, citing FN News, reports Samsung has cleared customer qualification for its 12-High HBM4E and targets mass production in 1H27 with a ramp in 2H27. TrendForce also reports that Nvidia is reportedly even requesting 4-High products, and that makers of in-house AI chips are looking at eight layers or fewer — a shift toward fewer stacks that would lower HBM bits per accelerator.</p>
+
+  <h2><a href="https://x.com/J2Wick/status/2137301027074585012" target="_blank" rel="noopener">SK hynix Reportedly Pulls Forward DRAM Capacity: M15X Second Cleanroom Move-In Two Months Early, Yongin Y1 to February</a></h2>
+  <p>Economist Korea, as relayed on X by @J2Wick (Dec 28; single source, not independently confirmed), reports that SK hynix accelerated equipment move-in for the second cleanroom at its Cheongju M15X fab by two months, adding up to 90,000 DRAM wafers per month at full capacity. The same report says activation of the first cleanroom at Yongin Y1 was brought forward from May to February 2027, that the Cheongju P&amp;T7 advanced-packaging plant is targeted for completion by late 2027, and that 2026 capex is expected in the high ₩40 trillion range. Earlier supply is the main thing the market is weighing in the debate over memory supply in late 2027.</p>
+
+  <h2><a href="https://biz.chosun.com/en/en-finance/2026/12/28/M6ZUUW3F25HFVFUAVMA3DCMSC4/" target="_blank" rel="noopener">Hana Securities Trims SK hynix Q4 Shipment Outlook on Weak Consumer Demand, Keeps Buy and ₩2.8M Target</a></h2>
+  <p>Hana Securities said Dec 28 that SK hynix's fourth-quarter DRAM and NAND shipments will fall short of its earlier forecast because of weak smartphone and PC demand, year-end inventory adjustments and order adjustments by cloud customers in Greater China. It still expects prices to hold, citing a rising HBM mix and long-term supply contracts, and kept its Buy rating and ₩2.8 million target. Hana flagged MATCH Act limits on process upgrades at the Wuxi DRAM plant (10% of global capacity) and the Dalian NAND plant (7%) as a supply factor, while arguing the share price already assumes a down cycle.</p>
+
+  <h2><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">Spot Check: DDR5 16Gb Holds at $49.17 for the First Flat Session Since Early December; DDR4 16Gb Slips 0.58%</a></h2>
+  <p>TrendForce's DRAM spot page, updated Dec 28 at 11:00 GMT+8, shows DDR5 16Gb (2Gx8) unchanged at $49.167 — the first flat reading after a steady slide from $57.17 on Dec 7. DDR4 16Gb fell 0.58% to $64.50, while DDR4 8Gb was flat at $38.10. On X, @pequityresearch relayed Evercore ISI's view that DDR5 contract prices keep rising even as spot falls, so the spot–contract split continues.</p>
+</section>
+
+
+<section id="inbox">
+  <div class="sec-h">From the Inbox <span>Dec 27–28 · Read-only scan</span></div>
+  <div class="brief"><b class="h">Semis &amp; Emerging Digest (Dec 28, 08:00 IST):</b> Says the export-bill question is settled because the law takes effect without a signature, and frames allied enforcement as the next debate. Calls memory the weak spot: HBM4E stack counts are drifting down (8-High at SK hynix, reported 4-High requests from Nvidia), SK hynix is pulling capacity forward, and a Wells Fargo forecast relayed on X has blended DRAM ASP peaking in 2027 at $13.59/GB before falling to $9.19/GB by 2030. Notes DDR5 contracts still rising while spot falls, and Korean memory exports up sharply.</div>
+  <div class="brief"><b class="h">Sell-side notes in the work inbox (Dec 27–28):</b> One Asia TMT morning note says Samsung reportedly cleared 12-High HBM4E qualification and repeats TrendForce's view that SK hynix's HBM revenue share falls from 45% to 32% in 2027. A weekly AI-infrastructure recap estimates consensus chip forecasts imply ~115 GW of power by end-2028 versus ~71 GW it can track. A macro outlook expects AI price pressure to ease in 2027 as memory price inflation slows sharply with more supply.</div>
+  <div class="brief"><b class="h">Internal flag (Dec 28, 06:27 IST):</b> Micron newly flagged on a valuation screen at $760.19 (Dec 24 close), 3.9x NTM P/E.</div>
+  <div class="brief"><b class="h">Personal inbox &amp; score:</b> Personal Gmail was only partly scanned today; the newest personal messages seen were newsletters with no memory-cycle content. No new AlphaSense emails since the Dec 27 weekly packs. Memory Cycle Score: no new print found; last 48.28 (Dec 25).</div>
+</section>
+
+
+
+
+<section id="onx">
+  <div class="sec-h">On X <span>Last ~24 hours · Rumors flagged</span></div>
+  <ul class="x">
+    <li><b><a href="https://x.com/pequityresearch/status/2137413356541661576">@pequityresearch</a></b> (Dec 28) — Samsung has supplied a 12-High HBM4E sample to a customer and completed the quality test; it is coordinating mass-production volume and timing for 12-High and 8-High, with 8-High also in customer quality testing.</li>
+    <li><b><a href="https://x.com/J2Wick/status/2137301027074585012">@J2Wick</a></b> (Dec 27, unconfirmed) — Cites Economist Korea: SK hynix pulled M15X second-cleanroom equipment move-in forward by two months (up to 90k DRAM wafers/month) and Yongin Y1 cleanroom activation from May to February 2027.</li>
+    <li><b><a href="https://x.com/pequityresearch/status/2137269787571159107">@pequityresearch</a></b> (Dec 27) — Evercore ISI: DDR5 contract pricing continues to increase despite spot pricing declining.</li>
+    <li><b><a href="https://x.com/pequityresearch/status/2137249686461329671">@pequityresearch</a></b> (Dec 27) — Wells Fargo forecast: memory peaks at 55.4% of semiconductor revenue in 2027E ($1,262.9B) and contracts 5.8% in 2029E; blended DRAM ASP peaks in 2027E at $13.59/GB, then $9.19/GB by 2030E.</li>
+    <li><b><a href="https://x.com/pequityresearch/status/2137259237508366608">@pequityresearch</a></b> (Dec 27) — Says suppliers have all pointed to tightness into 2028 but it is "mostly priced in," and sees more downside than upside in memory pricing now.</li>
+    <li><b><a href="https://x.com/pequityresearch/status/2137372533351411944">@pequityresearch</a></b> (Dec 28) — Points to its NAND expert call: China-driven ~30% spot drop, LTA floor resilience, US cloud supply gaps extending to 2030.</li>
+  </ul>
+</section>
+
+
+<section id="tracker" class="tracker">
+  <div class="sec-h">Cycle Tracker <span>vs No. 81 (Dec 27: unchanged / late upcycle)</span></div>
+  <figure>
+    <svg class="chart" viewBox="0 0 680 190" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Libre Franklin, Arial, sans-serif"><line x1="40" x2="660" y1="160.0" y2="160.0" stroke="#ddd" stroke-width="0.6"/><text x="35" y="163.0" font-size="9" fill="#666" text-anchor="end">$48</text><line x1="40" x2="660" y1="131.6" y2="131.6" stroke="#ddd" stroke-width="0.6"/><text x="35" y="134.6" font-size="9" fill="#666" text-anchor="end">$50</text><line x1="40" x2="660" y1="103.2" y2="103.2" stroke="#ddd" stroke-width="0.6"/><text x="35" y="106.2" font-size="9" fill="#666" text-anchor="end">$52</text><line x1="40" x2="660" y1="74.8" y2="74.8" stroke="#ddd" stroke-width="0.6"/><text x="35" y="77.8" font-size="9" fill="#666" text-anchor="end">$54</text><line x1="40" x2="660" y1="46.4" y2="46.4" stroke="#ddd" stroke-width="0.6"/><text x="35" y="49.4" font-size="9" fill="#666" text-anchor="end">$56</text><line x1="40" x2="660" y1="18.0" y2="18.0" stroke="#ddd" stroke-width="0.6"/><text x="35" y="21.0" font-size="9" fill="#666" text-anchor="end">$58</text><polyline fill="none" stroke="#0b5ea8" stroke-width="2" points="40.0,29.8 84.3,34.6 128.6,44.0 172.9,48.8 217.1,60.6 261.4,72.4 305.7,84.3 350.0,96.1 394.3,103.2 438.6,107.9 482.9,117.4 527.1,129.2 571.4,134.0 615.7,143.4 660.0,143.4"/><circle cx="40.0" cy="29.8" r="2.4" fill="#0b5ea8"/><text x="40.0" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/7</text><circle cx="84.3" cy="34.6" r="2.4" fill="#0b5ea8"/><circle cx="128.6" cy="44.0" r="2.4" fill="#0b5ea8"/><text x="128.6" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/9</text><circle cx="172.9" cy="48.8" r="2.4" fill="#0b5ea8"/><circle cx="217.1" cy="60.6" r="2.4" fill="#0b5ea8"/><text x="217.1" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/11</text><circle cx="261.4" cy="72.4" r="2.4" fill="#0b5ea8"/><circle cx="305.7" cy="84.3" r="2.4" fill="#0b5ea8"/><text x="305.7" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/15</text><circle cx="350.0" cy="96.1" r="2.4" fill="#0b5ea8"/><circle cx="394.3" cy="103.2" r="2.4" fill="#0b5ea8"/><text x="394.3" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/17</text><circle cx="438.6" cy="107.9" r="2.4" fill="#0b5ea8"/><circle cx="482.9" cy="117.4" r="2.4" fill="#0b5ea8"/><text x="482.9" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/21</text><circle cx="527.1" cy="129.2" r="2.4" fill="#0b5ea8"/><circle cx="571.4" cy="134.0" r="2.4" fill="#0b5ea8"/><text x="571.4" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/23</text><circle cx="615.7" cy="143.4" r="2.4" fill="#0b5ea8"/><circle cx="660.0" cy="143.4" r="2.4" fill="#0b5ea8"/><text x="660.0" y="180" font-size="8.5" fill="#555" text-anchor="middle">12/28</text><text x="40.0" y="22.8" font-size="9.5" fill="#111" text-anchor="start">$57.17</text><text x="660.0" y="135.4" font-size="9.5" font-weight="700" fill="#111" text-anchor="end">$49.17 flat</text></svg>
+    <figcaption class="src" style="font-size:8pt;color:#555">TrendForce DDR5 16Gb (2Gx8) spot session average, Dec 7–28, 2026. Source: TrendForce DRAM spot page and daily journal records.</figcaption>
+    <p style="font-size:9.6pt;margin-top:3pt"><i>What it shows:</i> DDR5 spot fell steadily from $57.17 on Dec 7 to $49.17 on Dec 24, about 14%. On Dec 28 it was unchanged for the first time in that slide, while DDR4 16Gb kept easing (−0.58%). One flat session is not a turn, but the pace of spot declines has slowed.</p>
+  </figure>
+  <table class="d">
+    <tr><th>KPI Playbook Signal</th><th>Today's Evidence (Dec 28)</th><th class="n">Read</th></tr>
+    <tr><td>Spot vs contract</td><td>DDR5 16Gb spot flat at $49.17 (first flat session since early Dec); DDR4 16Gb $64.50 (−0.58%). Evercore ISI (via X): DDR5 contracts still rising while spot falls.</td><td class="n">Bifurcated</td></tr>
+    <tr><td>NAND pricing</td><td>Expert call (Dec 27): 4Q26 NAND contracts +0–5% QoQ vs. 20% expected; 1Q27 consensus flat; spot −30% but above contract; no LTA floor triggered.</td><td class="n">Slowing</td></tr>
+    <tr><td>HBM &amp; leading edge</td><td>Samsung disputes SK hynix's HBM4E "first" and reportedly cleared 12-High qualification. Reported Nvidia requests for 4-High stacks would cut bits per accelerator.</td><td class="n">Tight / Rivalry up</td></tr>
+    <tr><td>Supply &amp; capex</td><td>SK hynix reportedly pulls M15X second cleanroom move-in forward two months (≤90k wpm) and Yongin Y1 to Feb 2027 (single source). Hana trims SK hynix Q4 shipments but holds price view.</td><td class="n">Supply earlier</td></tr>
+    <tr><td>Equities &amp; policy</td><td>KOSPI −1.24%, SK hynix −3.06%, Samsung −1.96% intraday (11:20 KST). Trump won't sign S.6088 but lets it become law ~Jan 1; Dec 31 China-fab licenses. Score last 48.28 (Dec 25).</td><td class="n">De-rating</td></tr>
+  </table>
+  <div class="verdict"><b>Verdict — Late upcycle; bifurcated — UNCHANGED vs No. 81:</b> DDR5 spot paused its slide and contracts are still reported rising, while HBM stays tight. Against that, NAND contract momentum is slowing sharply (expert call), SK hynix is reportedly bringing DRAM capacity forward, and memory stocks fell again on the Seoul reopen. These offset, so the late-upcycle, bifurcated call holds; the NAND contract slowdown and earlier supply are the items to watch into the Dec 31 contract prices.</div>
+</section>
+
+
+<section id="events">
+  <div class="sec-h">Events Calendar <span>Next ~2 weeks</span></div>
+  <table class="ev">
+    <tr><td class="dt">Mon Dec 28</td><td>KRX major-shareholder tax-selling &amp; dividend-eligibility cutoff (today); U.S. markets reopen</td><td class="st">Today</td></tr>
+    <tr><td class="dt">Wed Dec 30</td><td>KRX last trading day of 2026; FOMC minutes; TrendForce weekly spot update</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Thu Dec 31</td><td>DRAMeXchange contract prices; Korean China-fab U.S. tool licenses expire; KRX closed</td><td class="st">Expected</td></tr>
+    <tr><td class="dt">Fri Jan 1</td><td>S.6088 expected to become law without signature; Korea full-month December exports</td><td class="st">Policy watch</td></tr>
+    <tr><td class="dt">Tue Jan 5</td><td>U.S. JOLTS job openings (November)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">Wed–Sat Jan 6–9</td><td>CES 2027 (Las Vegas)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">~Jan 7–8</td><td>Samsung Electronics Q4 2026 preliminary results (unconfirmed)</td><td class="st">Expected</td></tr>
+    <tr><td class="dt">Fri Jan 8</td><td>U.S. December jobs report (Employment Situation)</td><td class="st">Scheduled</td></tr>
+    <tr><td class="dt">~Sun Jan 10</td><td>Taiwan December memory sales; China rare-earth export-curb pause expires</td><td class="st">Policy watch</td></tr>
+  </table>
+</section>
+
+<div class="sub"><div class="kicker">Sources &amp; further reading</div><ul class="src" style="columns:2;font-size:12px"><li><a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill" target="_blank" rel="noopener">CNN: Trump says he won&#x27;t sign chip export bill, but will allow it to take effect (Dec 27)</a></li><li><a href="https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him" target="_blank" rel="noopener">PBS/AP: Trump says he won&#x27;t sign AI chips export control bill but it can become law without him (Dec 27)</a></li><li><a href="https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/" target="_blank" rel="noopener">CBS News: Trump says he won&#x27;t sign chip export control bill, but will allow it to move forward (Dec 27)</a></li><li><a href="https://en.sedaily.com/market/2026/12/28/samsung-electronics-falls-1-percent-on-last-dividend-day" target="_blank" rel="noopener">Seoul Economic Daily: Samsung Electronics Falls 1% on Last Dividend Day Amid U.S. Chip Curbs (Dec 28)</a></li><li><a href="https://en.yna.co.kr/view/AEN20261228004700320" target="_blank" rel="noopener">Yonhap: Seoul shares down late Mon. morning on year-end dividend cutoff (Dec 28)</a></li><li><a href="https://biz.chosun.com/en/en-finance/2026/12/28/HOHCWQWYQFBF3FTV35VYFLRBLU/" target="_blank" rel="noopener">Chosun Biz: KOSPI falls on foreign selling and chip concerns as KOSDAQ rises (Dec 28)</a></li><li><a href="https://en.sedaily.com/business/2026/12/28/samsung-sk-hynix-clash-over-who-mass-produced-hbm4e-first" target="_blank" rel="noopener">Seoul Economic Daily: Samsung, SK hynix Clash Over Who Mass-Produced HBM4E First (Dec 28)</a></li><li><a href="https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/" target="_blank" rel="noopener">TrendForce: SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High (Dec 28)</a></li><li><a href="https://en.sedaily.com/society/2026/12/28/sk-hynix-starts-worlds-first-hbm4e-output-samsung-moves-to" target="_blank" rel="noopener">Seoul Economic Daily: SK hynix Starts World&#x27;s First HBM4E Output; Samsung Moves to 12-Layer (Dec 28)</a></li><li><a href="https://biz.chosun.com/en/en-finance/2026/12/28/M6ZUUW3F25HFVFUAVMA3DCMSC4/" target="_blank" rel="noopener">Chosun Biz: Hana Securities cuts SK hynix shipment forecast but maintains buy rating (Dec 28)</a></li><li><a href="https://www.trendforce.com/price/dram/dram_spot" target="_blank" rel="noopener">TrendForce: DRAM Spot Price (updated Dec 28)</a></li><li><a href="https://x.com/J2Wick/status/2137301027074585012" target="_blank" rel="noopener">X: @J2Wick on SK hynix bringing forward DRAM capacity expansion (Dec 27)</a></li></ul></div>
+<div class="foot"><span>The Memory Cycle Journal</span><span>Vol. I · No. 82</span><span>Monday, December 28, 2026</span><span>DRAM · NAND · HBM</span><span>Data as of ~08:30 IST</span></div>
+</body>
+</html>
